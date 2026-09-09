@@ -33,3 +33,5 @@ Virtual networks
 Other cloud services
 
 ABC doesn't need to purchase physical servers for these resources.
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/e93e17fc-a2c1-495e-a57b-cedf328d5d52" />
