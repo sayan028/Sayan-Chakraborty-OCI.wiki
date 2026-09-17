@@ -68,4 +68,4 @@ In Oracle Cloud Infrastructure (OCI), Users and Groups are part of Identity and 
 
 ### **Scroll down to Users, then Select the Users and then click on Create Group**
 
-<img width="1912" height="875" alt="image" src="https://github.com/user-attachments/assets/a0cfecf8-fafe-4a15-a302-2c721253ba14" />
+<img width="1911" height="842" alt="image" src="https://github.com/user-attachments/assets/c5a7b936-b8c6-4fcb-8308-87e847e83139" />
