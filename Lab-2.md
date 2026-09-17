@@ -6,7 +6,7 @@ In Oracle Cloud Infrastructure (OCI), Users and Groups are part of Identity and 
 
 2. Group - A Group is a collection of users who need similar types of access. Instead of assigning permissions to every user individually, we can create a group and assign users to it. Then we use an IAM policy to give that group the required permissions.
 
-## **How to create a user in OCI**
+## **How to create a User in OCI**
 
 ### **Click on the Burger menu/Nevegation menue**
 
@@ -36,5 +36,24 @@ In Oracle Cloud Infrastructure (OCI), Users and Groups are part of Identity and 
 
 <img width="1917" height="867" alt="image" src="https://github.com/user-attachments/assets/2010100f-f726-49b7-800c-390a72fdfa99" />
 
+## **How to create a Group in OCI**
 
+### **Click on the Burger menu/Nevegation menue**
 
+<img width="1929" height="851" alt="image" src="https://github.com/user-attachments/assets/fdffede1-54fd-46d6-8e2f-45e319e4d399" />
+
+## **Click on Identity & Security**
+
+<img width="1924" height="832" alt="image" src="https://github.com/user-attachments/assets/af8beb83-c626-4246-842e-8cd288ebddbb" />
+
+## **Click on the Domains**
+
+<img width="1902" height="866" alt="image" src="https://github.com/user-attachments/assets/7bdae131-edeb-4ec6-afa2-4c0f950a6178" />
+
+## **Click on the Default domain**
+
+<img width="1915" height="865" alt="image" src="https://github.com/user-attachments/assets/3a2bbba2-8373-4eee-a359-f5a88053ef8a" />
+
+## **Click on the User Management**
+
+<img width="1902" height="862" alt="image" src="https://github.com/user-attachments/assets/31eed56f-ee60-4345-98ba-a6a34aa386df" />
