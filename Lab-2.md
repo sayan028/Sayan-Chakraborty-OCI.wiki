@@ -28,6 +28,13 @@ In Oracle Cloud Infrastructure (OCI), Users and Groups are part of Identity and 
 
 <img width="1902" height="862" alt="image" src="https://github.com/user-attachments/assets/31eed56f-ee60-4345-98ba-a6a34aa386df" />
 
+## **Click on the Create option**
+
+<img width="1902" height="856" alt="image" src="https://github.com/user-attachments/assets/59ce8163-eb33-4ce3-ae19-2fe37ac81b50" />
+
+## **Write the First name, Last name, and Email ID of the user, then click on Create**
+
+<img width="1917" height="867" alt="image" src="https://github.com/user-attachments/assets/2010100f-f726-49b7-800c-390a72fdfa99" />
 
 
 
