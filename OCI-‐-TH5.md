@@ -4,7 +4,7 @@ In OCI, Inspect, Read, Use, and Manage are policy verbs that define how much acc
 
 Think of them as levels of permission, from basic information access to full control.
 
-1. Inspect — “I can see basic information”
+## **1. Inspect — “I can see basic information”**
 
 * Inspect gives the user permission to view basic information about a resource, but not its detailed contents or configuration.
 
@@ -13,7 +13,7 @@ A user can see that a Compute instance exists and view basic information about i
 
 Inspect = See that the resource exists.
 
-2. Read — “I can see more details”
+## **2. Read — “I can see more details”**
 
 * Read includes the permissions of Inspect and allows the user to view more detailed information about a resource.
 
@@ -22,7 +22,7 @@ A user can view the configuration and detailed information of a Compute instance
 
 Read = View detailed information.
 
-3. Use — “I can use the resource”
+## **3. Use — “I can use the resource”**
 
 * Use includes the permissions of Read and allows the user to perform certain actions using the resource, but generally not change its core configuration.
 
@@ -31,7 +31,7 @@ A user might be allowed to use an existing resource without being allowed to mod
 
 Use = Use the resource, but with limited control.
 
-4. Manage — “I have full control”
+## **4. Manage — “I have full control”**
 
 * Manage is the highest predefined permission level. It includes the permissions of Inspect, Read, and Use, and allows the user to create, modify, and delete resources where the relevant service supports those operations.
 
