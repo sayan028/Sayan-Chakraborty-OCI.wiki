@@ -32,7 +32,7 @@ We can create seven layers of compartments, including the root compartment.
 
 ## **How to create a Compartment in OCI**
 
-### **Click on the burger menu/Nevegation menue**
+### **Click on the Burger menu/Nevegation menue**
 
 <img width="1929" height="851" alt="image" src="https://github.com/user-attachments/assets/fdffede1-54fd-46d6-8e2f-45e319e4d399" />
 
@@ -51,3 +51,12 @@ We can create seven layers of compartments, including the root compartment.
 ## **Click on Create Compartments**
 
 <img width="1911" height="826" alt="image" src="https://github.com/user-attachments/assets/84167ba5-6787-4a23-a17f-2f66a1dd98ec" />
+
+## **Write the application name in the Name field and the company details in the Description field **
+
+<img width="1895" height="821" alt="image" src="https://github.com/user-attachments/assets/009d1add-e27b-4de7-86f7-281243250e20" />
+
+## **Click on Create Compartment**
+
+<img width="1907" height="832" alt="image" src="https://github.com/user-attachments/assets/61bcd2a3-bda5-45d7-b9a4-e6110b82554c" />
+
