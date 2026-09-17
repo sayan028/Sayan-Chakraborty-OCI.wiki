@@ -52,7 +52,7 @@ We can create seven layers of compartments, including the root compartment.
 
 <img width="1911" height="826" alt="image" src="https://github.com/user-attachments/assets/84167ba5-6787-4a23-a17f-2f66a1dd98ec" />
 
-## **Write the application name in the Name field and the company details in the Description field **
+## **Write the application name in the Name field and the company details in the Description field**
 
 <img width="1895" height="821" alt="image" src="https://github.com/user-attachments/assets/009d1add-e27b-4de7-86f7-281243250e20" />
 
