@@ -26,8 +26,9 @@ Suppose ABC Technologies has one OCI tenancy:
 
 4. Cost Tracking - Resources can be grouped into compartments to help with tracking and managing usage and costs.
 
-## ** How many layers can be created in a compartment?**
+## **How many layers can be created in a compartment?**
 
 We can create seven layers of compartments, including the root compartment.
+
 
 <img width="1312" height="1199" alt="image" src="https://github.com/user-attachments/assets/8b759200-44bc-4525-828a-fbe8e777cb8a" />
