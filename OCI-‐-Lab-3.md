@@ -15,3 +15,8 @@
 ### **Click on the Compartment account name (root) and then select the correct compartment**
 
 <img width="1905" height="862" alt="image" src="https://github.com/user-attachments/assets/d67ec27d-1a2e-48cf-bbc1-e9814c58c837" />
+
+### **Click on the Create Policy**
+
+<img width="1912" height="866" alt="image" src="https://github.com/user-attachments/assets/e2945f1f-fec8-4f9c-a7a5-d16e46e3aabd" />
+
