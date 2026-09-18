@@ -20,3 +20,13 @@
 
 <img width="1912" height="866" alt="image" src="https://github.com/user-attachments/assets/e2945f1f-fec8-4f9c-a7a5-d16e46e3aabd" />
 
+### **Write Policy Name, Description, and select compartment**
+
+<img width="1903" height="857" alt="image" src="https://github.com/user-attachments/assets/268b2408-1d31-4b25-ae63-360b386ae56f" />
+
+### **Scroll down to the Policy Builder field and click "Show manual editor"**
+
+<img width="1917" height="862" alt="image" src="https://github.com/user-attachments/assets/16e7da89-543d-4687-9c66-b9e3ef7b1349" />
+
+
+
