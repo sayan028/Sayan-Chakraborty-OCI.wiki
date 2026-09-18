@@ -28,5 +28,9 @@
 
 <img width="1917" height="862" alt="image" src="https://github.com/user-attachments/assets/16e7da89-543d-4687-9c66-b9e3ef7b1349" />
 
+### **Write a Policy manually and click on Create**
+
+<img width="1912" height="867" alt="image" src="https://github.com/user-attachments/assets/624eb63c-d7f2-4ca9-9929-9f077efe8032" />
+
 
 
