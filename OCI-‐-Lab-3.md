@@ -9,3 +9,5 @@
 <img width="1924" height="832" alt="image" src="https://github.com/user-attachments/assets/af8beb83-c626-4246-842e-8cd288ebddbb" />
 
 ### **Click on the Policies**
+
+<img width="1910" height="862" alt="image" src="https://github.com/user-attachments/assets/3f68e081-6783-433e-8dd0-121219c83a74" />
