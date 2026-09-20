@@ -15,15 +15,15 @@ When Computer A wants to communicate with Computer B, the IP address helps the n
 
 ## **2. What is RFC 1918?**
 
-n 1996, IETF published RFC 1918, which reserved specific IPv4 address ranges for private networks. These addresses are used inside organizations, homes, and cloud networks and cannot be directly routed on the public Internet.
+In 1996, IETF published RFC 1918, which reserved specific IPv4 address ranges for private networks. These addresses are used inside organizations, homes, and cloud networks and cannot be directly routed on the public Internet.
 
 ### **Private IP Ranges**
 
 There are three reserved ranges:
 
-* 10.0.0.0/8 → 10.0.0.0 – 10.255.255.255 → Large networks
-* 172.16.0.0/12 → 172.16.0.0 – 172.31.255.255 → Medium networks
-* 192.168.0.0/16 → 192.168.0.0 – 192.168.255.255 → Small/home networks
+* 10.0.0.0/8     →  10.0.0.0    –  10.255.255.255  →  Large networks
+* 172.16.0.0/12  →  172.16.0.0  –  172.31.255.255  →  Medium networks
+* 192.168.0.0/16 →  192.168.0.0 –  192.168.255.255 →  Small/home networks
 
 ### **Network and Broadcast Address**
 
