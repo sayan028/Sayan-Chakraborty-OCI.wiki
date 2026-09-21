@@ -1,4 +1,4 @@
-## **1. CIDR**
+## **A) CIDR**
 
 CIDR stands for Classless Inter-Domain Routing. It is a technique used to manage IP addresses efficiently and define the size of a network.
 
@@ -21,7 +21,7 @@ CIDR was introduced to provide more flexibility in assigning IP addresses. It al
 
 Subnetting is the practical technique used to divide a larger network into smaller networks.
 
-## **2. IP Subnetting**
+## **B) IP Subnetting**
 
 IP Subnetting is the process of dividing a larger IP network into multiple smaller networks, known as subnets.
 
@@ -56,4 +56,17 @@ In simple terms:
 
 Subnet Mask = Helps us separate the Network part from the Host part of an IP address.
 
-## **3. IP Subnetting with MXToolbox**
+## **C) IP Subnetting with MXToolbox**
+
+**Step 1.** Open this website in a new tab [MXToolbox](https://mxtoolbox.com/subnetcalculator.aspx)
+
+<img width="1897" height="553" alt="image" src="https://github.com/user-attachments/assets/3db99280-5b48-459e-a4ff-a8f7cd3f2581" />
+
+**Step 2.** Provide an RFC 1918 Private IP example- 10.0.0.0
+
+<img width="1933" height="572" alt="image" src="https://github.com/user-attachments/assets/d23aa4bc-1d0a-4337-a2b2-1196fb7f9945" />
+
+**Step 3.** Click on the dropdown menu and according to how many IPs you need, select a CIDR suffix; for example I select 32.
+
+<img width="1895" height="815" alt="image" src="https://github.com/user-attachments/assets/6c1d5960-054b-49e6-8a35-68881d9ea28f" />
+
