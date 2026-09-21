@@ -15,3 +15,18 @@
 ### We can write any text into a Shape by double-clicking inside the shape
 
 <img width="1068" height="390" alt="image" src="https://github.com/user-attachments/assets/a2b8b423-0daf-4b7e-99c3-4ebb22fc9045" />
+
+### We can create a table by clicking on the table icon on the top menu bar and selecting the number of columns and rows by dragging.
+
+<img width="1907" height="871" alt="image" src="https://github.com/user-attachments/assets/54ec8d06-fb1a-4d4d-b946-cab0aa3eed94" />
+
+### We can write any text into a cell by double-clicking inside the cell.
+
+<img width="1913" height="870" alt="image" src="https://github.com/user-attachments/assets/6c742a3f-514a-4d55-b309-21542b23d383" />
+
+### We can also paint a cell in any color by clicking on the paint icon on the top menu bar and selecting the color from the right panel
+
+<img width="1910" height="870" alt="image" src="https://github.com/user-attachments/assets/141a5b82-4bee-41fd-b76d-323d3f761c51" />
+
+
+
