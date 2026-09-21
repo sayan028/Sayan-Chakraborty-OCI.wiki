@@ -70,3 +70,14 @@ Subnet Mask = Helps us separate the Network part from the Host part of an IP add
 
 <img width="1895" height="815" alt="image" src="https://github.com/user-attachments/assets/6c1d5960-054b-49e6-8a35-68881d9ea28f" />
 
+**Step 4.** It will show the output details below
+
+<img width="1909" height="822" alt="image" src="https://github.com/user-attachments/assets/92cb62d3-d3d7-47c6-a4d7-298e8baff457" />
+
+**Step 5.** Creating separate networks out of a single network. We will divide the network into two networks with equal amounts; for example, for the first network, we choose 10.0.0.0/27
+
+<img width="1909" height="822" alt="image" src="https://github.com/user-attachments/assets/92cb62d3-d3d7-47c6-a4d7-298e8baff457" />
+
+**Step 6.** For the second network, we choose 10.0.1.0/27. With this, we can choose 31 networks, and each network consists of 31 IPs.
+
+<img width="1900" height="832" alt="image" src="https://github.com/user-attachments/assets/78a612a2-144a-42d7-b62d-582ff5d205cf" />
