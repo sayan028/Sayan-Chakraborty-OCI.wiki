@@ -23,3 +23,11 @@
 ### **Step 6** - On the Configuration page, provide Basic informations, write VCN name and select the Network Compartment from the dropdown
 
 <img width="1912" height="867" alt="image" src="https://github.com/user-attachments/assets/999125de-bdcc-40fd-807a-99833c77fbea" />
+
+### **Step 7** - Scroll down and see that Oracle automatically suggests your VCN IPv4 CIDR block
+
+<img width="1897" height="817" alt="image" src="https://github.com/user-attachments/assets/c9a86f4b-363c-4414-b170-7f1d7793ac5f" />
+
+### **Step 8** - Again, scroll down and see that Oracle also suggests a public subnet and a private subnet
+
+<img width="1897" height="822" alt="image" src="https://github.com/user-attachments/assets/d7530da2-ee87-42f7-9b07-64e2d3d5bad9" />
