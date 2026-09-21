@@ -24,9 +24,10 @@
 
 <img width="1913" height="870" alt="image" src="https://github.com/user-attachments/assets/6c742a3f-514a-4d55-b309-21542b23d383" />
 
-### We can also paint a cell in any color by clicking on the paint icon on the top menu bar and selecting the color from the right panel
+### We can paint a cell in any color by clicking on the paint icon on the top menu bar and selecting the color from the right panel
 
 <img width="1910" height="870" alt="image" src="https://github.com/user-attachments/assets/141a5b82-4bee-41fd-b76d-323d3f761c51" />
 
+### We can draw waypoints & connections to a diagram by clicking on the waypoints & connections icon on the top menu bar
 
-
+<img width="1906" height="827" alt="image" src="https://github.com/user-attachments/assets/5bbb8a2d-6a28-4dab-abb8-35fc59813ea6" />
