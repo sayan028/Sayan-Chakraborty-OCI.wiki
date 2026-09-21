@@ -28,6 +28,14 @@
 
 <img width="1897" height="817" alt="image" src="https://github.com/user-attachments/assets/c9a86f4b-363c-4414-b170-7f1d7793ac5f" />
 
-### **Step 8** - Again, scroll down and see that Oracle also suggests a public subnet and a private subnet
+### **Step 8** - Again, scroll down and see that Oracle also suggests a public subnet and a private subnet. Then click Next on the bottom right side.
 
-<img width="1897" height="822" alt="image" src="https://github.com/user-attachments/assets/d7530da2-ee87-42f7-9b07-64e2d3d5bad9" />
+<img width="1897" height="822" alt="image" src="https://github.com/user-attachments/assets/4872aaf5-b757-4e0f-b005-68c469296c61" />
+
+### **Step 9** - Review all the details, and if everything is fine, then click Create
+
+<img width="1896" height="827" alt="image" src="https://github.com/user-attachments/assets/528c7b17-06c3-493f-8894-0408b4b97710" />
+
+### **Step 10** - After all processes are done, click on View VCN
+
+<img width="1903" height="841" alt="image" src="https://github.com/user-attachments/assets/0514944d-e829-45d1-8fdd-8f20a299c049" />
