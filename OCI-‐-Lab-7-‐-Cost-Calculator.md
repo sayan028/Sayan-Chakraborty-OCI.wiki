@@ -14,7 +14,8 @@ It allows us to select the required OCI services, configure their specifications
 
 <img width="1897" height="862" alt="image" src="https://github.com/user-attachments/assets/89fef5c5-0fd3-421b-8417-3a606d16fcbf" />
 
-### **Step 3** - Several options will appear under Compute (Server). Let's select the first option, “Virtual Machine.”
+### **Step 3** - Several options will appear under Compute (Server). Let's select the first option, “Virtual Machine”, then click on "Load"
 
-<img width="1905" height="866" alt="image" src="https://github.com/user-attachments/assets/ea8446f2-9a82-4112-b8af-0f3c39cbb1a6" />
+<img width="1905" height="866" alt="image" src="https://github.com/user-attachments/assets/7a3e97f4-ae4e-4573-a68f-04a7529e3467" />
 
+### **Step 4** - 
