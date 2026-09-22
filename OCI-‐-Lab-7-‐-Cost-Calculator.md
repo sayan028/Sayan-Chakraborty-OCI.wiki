@@ -18,4 +18,13 @@ It allows us to select the required OCI services, configure their specifications
 
 <img width="1905" height="866" alt="image" src="https://github.com/user-attachments/assets/7a3e97f4-ae4e-4573-a68f-04a7529e3467" />
 
-### **Step 4** - 
+### **Step 4** - As per the requirement, we need to select the appropriate Processor, Shape, OCPU, and Memory for the Virtual Machine.
+
+<img width="1897" height="812" alt="image" src="https://github.com/user-attachments/assets/6450eb69-134b-4cdf-be52-6cfe39e11fd3" />
+
+### **Step 5** - The highlighted section represents the estimated cost of the selected Virtual Machine configuration.
+
+**Estimated Monthly Cost:** This section displays the estimated monthly cost of the configured Virtual Machine. The calculation is based on the selected VM configuration and its expected usage. In this example, the VM is configured for 1 instance running for 744 hours per month, with an estimated monthly compute cost of ₹3,696.44.
+
+<img width="1897" height="812" alt="image" src="https://github.com/user-attachments/assets/a9d5c23e-b4e7-4fb8-8f80-1d41599e939d" />
+
