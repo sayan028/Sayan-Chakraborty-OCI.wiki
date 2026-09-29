@@ -16,11 +16,22 @@ When we download a private SSH key, it gets downloaded in the .key (PEM) format,
 
 <img width="367" height="132" alt="image" src="https://github.com/user-attachments/assets/9fe91eaf-c799-4333-abdd-909b63bb30fc" />
 
-### **Step 4** - Select the private key which is shown in .key extension and click open
+### **Step 4** - Select the private key, which is shown in .key extension and click Open
 
 <img width="327" height="202" alt="image" src="https://github.com/user-attachments/assets/00cb4a80-aaa8-4751-962e-63bfb44e3850" />
 
-### **Step 5** - A Notice pop-up will appear click OK
+### **Step 5** - A Notice pop-up will appear; click OK
 
 <img width="401" height="256" alt="image" src="https://github.com/user-attachments/assets/283a1c46-e8d7-4225-a92c-14152fb4528d" />
 
+### **Step 6** - In the action panel, click on Save private key
+
+<img width="787" height="140" alt="image" src="https://github.com/user-attachments/assets/225a0653-a3d9-46ee-ba91-b670d51bc339" />
+
+### **Step 7** - A Warning pop-up will appear click Yes
+
+<img width="352" height="197" alt="image" src="https://github.com/user-attachments/assets/7767d596-4e32-4d1c-9175-c883aa06f41d" />
+
+### **Step 8** - To save enter file name without extension and click Save
+
+<img width="931" height="200" alt="image" src="https://github.com/user-attachments/assets/501195ff-8264-477e-b1db-feefcc72e3f9" />
