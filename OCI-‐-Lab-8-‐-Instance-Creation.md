@@ -52,3 +52,8 @@ Instead of purchasing and maintaining a physical server in your own data center,
 ### **Step 8** - Select a Fault Domain or leave it for OCI to choose the right FD for the instance
 
 <img width="997" height="276" alt="image" src="https://github.com/user-attachments/assets/e223acd2-8fe6-4950-b05c-c6d61e44bda6" />
+
+## Meaning of Image and Shape Category
+
+* **Image:** OS (operating system) of the server.
+* **Shape:** Hardware resources/processor allocated to an instance.
