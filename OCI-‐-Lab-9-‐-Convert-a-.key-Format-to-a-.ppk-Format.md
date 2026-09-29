@@ -10,7 +10,7 @@ When we download a private SSH key, it gets downloaded in the .key (PEM) format,
 
 ### **Step 2** - On the PuTTYgen application home page click on Load
 
-<img width="792" height="568" alt="image" src="https://github.com/user-attachments/assets/47edd028-89a8-4d69-a029-a0efde5fae5d" />
+<img width="797" height="572" alt="image" src="https://github.com/user-attachments/assets/db91fde2-b05b-40ff-b6b9-4bfe59a0a767" />
 
 ### **Step 3** - Select file type as All Files (*.*) and select path to the private key
 
