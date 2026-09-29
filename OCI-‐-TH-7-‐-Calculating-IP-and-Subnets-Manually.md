@@ -23,13 +23,11 @@ Public / Internet level
 │  8 bits │  8 bits │  8 bits │  8 bits │
 └─────────┴─────────┴─────────┴─────────┘</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></div></pre>
 <p dir="auto" data-start="558" data-end="613">Each octet can contain a combination of binary numbers.</p>
-<h3 data-section-id="1gknzll" dir="auto" data-start="615" data-end="633">Binary Numbers</h3>
+<h3 data-section-id="1gknzll" dir="auto" data-start="615" data-end="633">Type Of Numbers</h3>
 <div dir="auto" class="group TyagGW_tableContainer"><div tabindex="-1" class="TyagGW_tableWrapper flex flex-col-reverse w-fit">
-Decimal Number | Binary Number
--- | --
-0 | 0
-1 | 01
-2 | 10
+
+* Decimal Number - 0, 1, 2, 3 ...
+* Binary Number - 0 or 1
 
 </div></div>
 <h3 data-section-id="z63mzz" dir="auto" data-start="1000" data-end="1015">Calculation</h3>
