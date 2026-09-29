@@ -35,3 +35,20 @@ Instead of purchasing and maintaining a physical server in your own data center,
 ### **Step 4** - Click on Create instance
 
 <img width="1912" height="817" alt="image" src="https://github.com/user-attachments/assets/2bd16528-b6a9-4ccc-978a-65954e00558b" />
+
+### **Step 5** - Give the instance a name and select the compute service compartment
+
+<img width="1312" height="451" alt="image" src="https://github.com/user-attachments/assets/fcffa625-b351-48d3-9857-c38b91daa2be" />
+
+### **Step 6** - In the Placement section, choose any one availability domain
+
+<img width="1350" height="377" alt="image" src="https://github.com/user-attachments/assets/e90a0fea-a855-4a39-99b0-70c9fe798fd3" />
+
+### **Step 7** - Click on Advanced options and select the preferred capacity type
+* Note: Industry preference - **"On-demand capacity"** We pay only for services we use
+
+<img width="1442" height="447" alt="image" src="https://github.com/user-attachments/assets/853edf53-42b0-4c84-a8b5-29c7dd82c43e" />
+
+### **Step 8** - Select a Fault Domain or leave it for OCI to choose the right FD for the instance
+
+<img width="997" height="276" alt="image" src="https://github.com/user-attachments/assets/e223acd2-8fe6-4950-b05c-c6d61e44bda6" />
