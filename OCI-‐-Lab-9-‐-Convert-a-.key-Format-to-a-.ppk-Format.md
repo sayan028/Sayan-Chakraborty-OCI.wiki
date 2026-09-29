@@ -4,5 +4,23 @@ When we download a private SSH key, it gets downloaded in the .key (PEM) format,
 
 ## **Steps to Convert**
 
-### **Step 1** - Download PuTTY Package file
-**Note:** [PuTTY Package file](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) comes with bundle of applications which includes PuTTYgen (for key generation), PuTTY (for connecting to the instance) and other utility applications.
+### **Step 1** - Use PuTTYgen for private key format conversion
+
+<img width="972" height="922" alt="image" src="https://github.com/user-attachments/assets/f4a58417-d07f-4e7f-8cba-26db19d13a47" />
+
+### **Step 2** - On the PuTTYgen application home page click on Load
+
+<img width="792" height="568" alt="image" src="https://github.com/user-attachments/assets/47edd028-89a8-4d69-a029-a0efde5fae5d" />
+
+### **Step 3** - Select file type as All Files (*.*) and select path to the private key
+
+<img width="367" height="132" alt="image" src="https://github.com/user-attachments/assets/9fe91eaf-c799-4333-abdd-909b63bb30fc" />
+
+### **Step 4** - Select the private key which is shown in .key extension and click open
+
+<img width="327" height="202" alt="image" src="https://github.com/user-attachments/assets/00cb4a80-aaa8-4751-962e-63bfb44e3850" />
+
+### **Step 5** - A Notice pop-up will appear click OK
+
+<img width="401" height="256" alt="image" src="https://github.com/user-attachments/assets/283a1c46-e8d7-4225-a92c-14152fb4528d" />
+
