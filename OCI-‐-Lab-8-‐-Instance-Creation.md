@@ -66,3 +66,12 @@ Instead of purchasing and maintaining a physical server in your own data center,
 
 <img width="1481" height="725" alt="image" src="https://github.com/user-attachments/assets/7943ad8a-9c0c-4a22-a0c8-dcd63143361b" />
 <img width="1502" height="768" alt="image" src="https://github.com/user-attachments/assets/9242b660-d1e9-490c-9cef-aab8e7331feb" />
+
+### **Step 11** - Click Change shape
+
+<img width="1320" height="322" alt="image" src="https://github.com/user-attachments/assets/fdfaa926-574b-4b31-a4db-981d9c2ee693" />
+
+### **Step 12** - On Browse all shapes page select Instance type and Shape series (AMD recommended)
+
+<img width="1467" height="636" alt="image" src="https://github.com/user-attachments/assets/ec83de0d-d5a2-4316-84a8-e6d5384be919" />
+
