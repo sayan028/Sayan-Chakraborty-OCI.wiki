@@ -75,3 +75,12 @@ Instead of purchasing and maintaining a physical server in your own data center,
 
 <img width="1467" height="636" alt="image" src="https://github.com/user-attachments/assets/ec83de0d-d5a2-4316-84a8-e6d5384be919" />
 
+### **Step 12** - Configure hardware resources and Click Expand button
+
+<img width="1322" height="262" alt="image" src="https://github.com/user-attachments/assets/4765b38c-b6bf-48f5-8b17-5f94ed34998a" />
+
+### **Step 13** - Select the shape build (Number of OCPUs and Amount of memory (GB)), then click Select shape
+
+<img width="1507" height="777" alt="image" src="https://github.com/user-attachments/assets/040459aa-0d7d-4f7e-8978-b4fe5107505e" />
+
+
