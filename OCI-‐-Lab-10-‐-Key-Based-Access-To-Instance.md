@@ -55,4 +55,4 @@ To connect to an Oracle Cloud Infrastructure (OCI) instance using PuTTY we need 
 
 ### **Step 11** - Now we can give any linux commands
 
-<img width="957" height="577" alt="image" src="https://github.com/user-attachments/assets/8e2a5244-a917-4720-96b8-e4807beb2c65" />
+<img width="961" height="576" alt="image" src="https://github.com/user-attachments/assets/b3dfd4c0-0431-4856-9136-7c99fa9cc443" />
