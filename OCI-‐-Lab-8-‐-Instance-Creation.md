@@ -20,9 +20,18 @@ Instead of purchasing and maintaining a physical server in your own data center,
 
 ## **Steps to create an Instance in OCI**
 
-### **Step 1** - Click on the Burger menu/Nevegation menue
+### **Step 1** - Click on the Burger menu/Nevegation menu
 
 <img width="1929" height="851" alt="image" src="https://github.com/user-attachments/assets/5241a635-3d33-45c4-b398-41e51715e40c" />
 
-### **Step 2** - Click on Compute
+### **Step 2** - Click on Compute and then Instances
 
+<img width="1929" height="682" alt="image" src="https://github.com/user-attachments/assets/022b094e-edcc-48ed-9a3e-7786c271b5b1" />
+
+### **Step 3** - Select the correct compartment to create an Instance
+
+<img width="1917" height="836" alt="image" src="https://github.com/user-attachments/assets/6ee8d099-c10a-4322-860b-9c49df052b18" />
+
+### **Step 4** - Click on Create instance
+
+<img width="1912" height="817" alt="image" src="https://github.com/user-attachments/assets/2bd16528-b6a9-4ccc-978a-65954e00558b" />
