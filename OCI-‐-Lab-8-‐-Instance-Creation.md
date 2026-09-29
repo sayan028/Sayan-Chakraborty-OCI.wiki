@@ -62,3 +62,7 @@ Instead of purchasing and maintaining a physical server in your own data center,
 
 <img width="1327" height="507" alt="image" src="https://github.com/user-attachments/assets/71c708a3-8b69-44b2-a3d2-445e6e2cee8e" />
 
+### **Step 10** - On the Select an image page, select an OS and its version (the second-latest version is always recommended) and then click Select image
+
+<img width="1481" height="725" alt="image" src="https://github.com/user-attachments/assets/7943ad8a-9c0c-4a22-a0c8-dcd63143361b" />
+<img width="1502" height="768" alt="image" src="https://github.com/user-attachments/assets/9242b660-d1e9-490c-9cef-aab8e7331feb" />
