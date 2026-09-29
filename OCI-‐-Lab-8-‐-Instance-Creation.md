@@ -114,3 +114,15 @@ Instead of purchasing and maintaining a physical server in your own data center,
 
 <img width="1080" height="470" alt="image" src="https://github.com/user-attachments/assets/7245bd65-f4df-4d33-a512-ab79d9ea28a2" />
 
+### **Step 20** - Click Next
+
+<img width="1887" height="95" alt="image" src="https://github.com/user-attachments/assets/9dc375c2-f1ba-4da3-9018-7df0403542fa" />
+
+### **Step 21** - On the Storage page, we need to do nothing and click Next
+
+<img width="1866" height="886" alt="image" src="https://github.com/user-attachments/assets/3c07f6df-f5ce-419e-a8da-e005c4a0f496" />
+
+### **Step 22** - Review all the details and click Create
+
+<img width="1900" height="837" alt="image" src="https://github.com/user-attachments/assets/a20613bb-2398-4da4-81d9-d318f516bfba" />
+<img width="1915" height="821" alt="image" src="https://github.com/user-attachments/assets/16e10446-d264-4310-8b53-0c09b00a4bed" />
