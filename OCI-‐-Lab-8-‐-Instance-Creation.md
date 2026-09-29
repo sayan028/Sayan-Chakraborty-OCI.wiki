@@ -53,7 +53,12 @@ Instead of purchasing and maintaining a physical server in your own data center,
 
 <img width="997" height="276" alt="image" src="https://github.com/user-attachments/assets/e223acd2-8fe6-4950-b05c-c6d61e44bda6" />
 
-## Meaning of Image and Shape Category
+## Meaning of Image and Shape Category in OCI
 
 * **Image:** OS (operating system) of the server.
 * **Shape:** Hardware resources/processor allocated to an instance.
+
+### **Step 9** - Click Change image icon
+
+<img width="1327" height="507" alt="image" src="https://github.com/user-attachments/assets/71c708a3-8b69-44b2-a3d2-445e6e2cee8e" />
+
