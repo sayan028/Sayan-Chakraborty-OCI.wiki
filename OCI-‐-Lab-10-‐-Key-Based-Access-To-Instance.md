@@ -24,3 +24,19 @@ To connect to an Oracle Cloud Infrastructure (OCI) instance using PuTTY we need 
 ### **Step 4** - In the SSH expanded menu click [+] icon which is on the left side of Auth
 
 <img width="180" height="366" alt="image" src="https://github.com/user-attachments/assets/b689b2f8-a564-4d08-9e63-6f86733702e2" />
+
+### **Step 5** - In the Auth expanded menu, click Credentials
+
+<img width="202" height="465" alt="image" src="https://github.com/user-attachments/assets/7e532864-ee82-44d6-9837-92f44c1a3c6e" />
+
+### **Step 6** - Click Browse to open the private key file for authentication
+
+<img width="587" height="530" alt="image" src="https://github.com/user-attachments/assets/de354e47-9342-4479-99d5-c7b1c1b6ab2e" />
+
+### **Step 7** - Navigate to where we stored our .ppk format private key, select it, and click Open
+
+<img width="747" height="452" alt="image" src="https://github.com/user-attachments/assets/4f7f54f5-578e-4a76-9cfe-5e0e666d70b9" />
+
+### **Step 8** - Now path to the .ppk file will show up in Browse input
+
+<img width="592" height="542" alt="image" src="https://github.com/user-attachments/assets/1b4d5c7b-4112-427b-a18f-34bc9b5b7e75" />
