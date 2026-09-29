@@ -37,6 +37,14 @@ To connect to an Oracle Cloud Infrastructure (OCI) instance using PuTTY we need 
 
 <img width="747" height="452" alt="image" src="https://github.com/user-attachments/assets/4f7f54f5-578e-4a76-9cfe-5e0e666d70b9" />
 
-### **Step 8** - Now path to the .ppk file will show up in Browse input
+### **Step 8** - Now path to the .ppk file will show up in the Browse input, and click Open
 
-<img width="592" height="542" alt="image" src="https://github.com/user-attachments/assets/1b4d5c7b-4112-427b-a18f-34bc9b5b7e75" />
+<img width="592" height="544" alt="image" src="https://github.com/user-attachments/assets/c0121257-796f-4dcc-845c-d0080b5d6af5" />
+
+### **Step 9** - Click Accept and proceed
+
+<img width="827" height="589" alt="image" src="https://github.com/user-attachments/assets/2cb8a258-d362-402d-8758-75dba70c5494" />
+
+### **Step 10** - Find our Username in instance details and enter your Username in PuTTY and hit Enter (we can change Username)
+
+<img width="1645" height="775" alt="image" src="https://github.com/user-attachments/assets/7bb8ce28-b6a9-4fa1-98f1-62a05dd2d7bb" />
