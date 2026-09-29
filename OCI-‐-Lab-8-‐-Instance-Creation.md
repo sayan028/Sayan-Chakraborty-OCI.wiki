@@ -83,4 +83,34 @@ Instead of purchasing and maintaining a physical server in your own data center,
 
 <img width="1507" height="777" alt="image" src="https://github.com/user-attachments/assets/040459aa-0d7d-4f7e-8978-b4fe5107505e" />
 
+### **Step 14** - Click Next
+
+<img width="1890" height="92" alt="image" src="https://github.com/user-attachments/assets/d2765832-70d4-4d73-89b3-779e81e13cf7" />
+
+### **Step 15** - Click Next
+
+<img width="1871" height="898" alt="image" src="https://github.com/user-attachments/assets/7993983a-c673-4a0b-a921-9ccbe444a6fc" />
+
+### **Step 16** - On the Networking page, under Primary network, choose Select existing virtual cloud network and inside the Virtual cloud network compartment, select the network service compartment. It will automatically select the VCN from that network service compartment
+
+<img width="1612" height="617" alt="image" src="https://github.com/user-attachments/assets/6f5cc2d8-800d-47e8-98d9-81f2c2935985" />
+
+### **Step 17** - For Subnet selection, select the network service compartment for the Subnet compartment and then in the Subnet selection dropdown, select Public subnet
+
+<img width="1245" height="332" alt="image" src="https://github.com/user-attachments/assets/b41ce1d6-9628-4651-94ca-5d1b6518db78" />
+
+### **Step 18** - Inside Private IPv4 address assignment and Private IPv4 address assignment select Automatically assign
+
+<img width="1697" height="565" alt="image" src="https://github.com/user-attachments/assets/e4c8ee14-283c-4f70-933a-76fb204e2f80" />
+
+### **Step 19** - Add SSH keys
+
+* To connect to the instance, we need both the SSH key pair public key and private key (asymmetric keys: different from each other)
+* The first time we create an instance, we generate a key pair and download it in .pem (Privacy-Enhanced Mail) format, but when trying to login, we need .ppk (PuTTY Private Key) format of the key.
+
+<img width="1097" height="402" alt="image" src="https://github.com/user-attachments/assets/ae9588ae-5768-449b-ba64-bfad41b19077" />
+
+## **Note:-** Next time while creating instance we can use same key pair by choosing second option
+
+<img width="1080" height="470" alt="image" src="https://github.com/user-attachments/assets/7245bd65-f4df-4d33-a512-ab79d9ea28a2" />
 
