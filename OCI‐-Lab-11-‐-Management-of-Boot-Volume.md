@@ -10,9 +10,17 @@ A Boot Volume is a persistent block storage device that contains:
 - Installed software
 - System configurations
 
-Let's understand with a simple drawing:
+Let's understand with a simple Table:
 
-<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/23c34095-117b-4231-ace3-f858320a5a1c" />
+| Component | Description |
+|---|---|
+| **OCI Compute Instance** | The virtual machine running in OCI |
+| ↓ | The Compute Instance uses the Boot Volume to start the operating system |
+| **Boot Volume** | Persistent storage containing the files required by the instance |
+| **OS** | Operating system installed on the instance |
+| **System Files** | Files required for the operating system to function |
+| **Applications** | Software and applications installed on the instance |
+| **Configuration** | System and application configuration files |
 
 The boot volume remains available even when the Instance is stopped.
 
