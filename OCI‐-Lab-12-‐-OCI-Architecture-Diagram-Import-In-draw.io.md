@@ -91,6 +91,8 @@ OCI Library.xml
 
 Select the file and click **Open**.
 
+<img width="690" height="326" alt="image" src="https://github.com/user-attachments/assets/a946cbe3-6ca7-44dc-a3d4-3ab22d8341eb" />
+
 draw.io will import the OCI diagram library.
 
 ---
@@ -98,6 +100,8 @@ draw.io will import the OCI diagram library.
 ## Step 7: Access the OCI Library
 
 After the import is completed, the **OCI Library** will appear in the **left-side panel** of draw.io.
+
+<img width="357" height="607" alt="image" src="https://github.com/user-attachments/assets/0e14f5d9-94f3-4cd8-a7b3-6b2f17208085" />
 
 You can now select and drag OCI components onto the canvas to create your architecture diagrams.
 
@@ -118,6 +122,8 @@ For example, you can use OCI shapes for:
 Once the library has been imported successfully, the OCI service icons will be available directly inside draw.io.
 
 You can then create your OCI architecture diagrams by **dragging the required OCI components from the library onto the drawing canvas**.
+
+<img width="232" height="563" alt="image" src="https://github.com/user-attachments/assets/6f064640-6787-4482-9b0e-7cb4e5b444b8" />
 
 ### Quick Flow
 
