@@ -381,11 +381,15 @@ For routine maintenance activities, particular directories such as `/home`, `/tm
 
 User-related files and data stored under `/home` can be managed according to the requirements of the system and individual users.
 
+<img width="602" height="177" alt="image" src="https://github.com/user-attachments/assets/36a25453-3249-4f3a-abcc-30d1c0475950" />
+
 ---
 
 ## 2. `/tmp`
 
 Since `/tmp` contains temporary files, unnecessary or outdated temporary data can be cleaned when appropriate.
+
+<img width="1003" height="481" alt="image" src="https://github.com/user-attachments/assets/239615ad-a0ac-4d19-8bf6-bb7bcd7f7364" />
 
 ---
 
@@ -395,6 +399,9 @@ Maintenance activities are commonly performed on specific areas under `/var`, pa
 
 - `/var/log`
 - `/var/tmp`
+
+<img width="947" height="673" alt="image" src="https://github.com/user-attachments/assets/c8279168-f66a-4f0f-b33c-3ed235bd2b4f" />
+<img width="1517" height="272" alt="image" src="https://github.com/user-attachments/assets/ca3e518c-831f-49e8-a2dc-270173f6a87d" />
 
 ### `/var/log`
 
@@ -406,11 +413,14 @@ For example:
 
 ```text
 /var/log/secure
+
 ```
 
 The contents of this file can be checked when reviewing security-related system activity.
 
 For example, we can view the last 10 lines or last 100 lines when troubleshooting or checking recent activity.
+
+<img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/97003daf-0a33-4327-87d7-fe7415c8acf2" />
 
 ---
 
