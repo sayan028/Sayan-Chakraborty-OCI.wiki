@@ -373,7 +373,7 @@ Examples of runtime information include:
 
 # Maintenance of File System
 
-Not every Linux directory is normally maintained manually.
+Note: every Linux directory is normally maintained manually.
 
 For routine maintenance activities, particular directories such as `/home`, `/tmp`, and selected areas under `/var` are commonly considered.
 
