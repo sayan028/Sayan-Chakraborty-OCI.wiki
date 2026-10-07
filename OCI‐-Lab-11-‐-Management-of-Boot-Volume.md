@@ -34,6 +34,8 @@ The `/` directory is the **top-level directory** of the Linux file-system hierar
 
 The **root user** has the required privileges to modify protected content within this directory.
 
+<img width="772" height="127" alt="image" src="https://github.com/user-attachments/assets/328c9a1a-2496-47af-b149-351b1a8333c2" />
+
 ---
 
 ## 2. `/root` — Root User's Home Directory
