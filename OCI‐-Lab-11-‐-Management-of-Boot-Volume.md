@@ -44,6 +44,9 @@ The `/root` directory is the personal home directory of the **root user**.
 
 Normal users generally do not have permission to access or modify the contents of this directory.
 
+<img width="527" height="57" alt="image" src="https://github.com/user-attachments/assets/06f04623-2a1b-4351-84d6-53688accbbc6" />
+<img width="511" height="46" alt="image" src="https://github.com/user-attachments/assets/ee8a8454-b991-4ebc-b699-a09fac5877d6" />
+
 ---
 
 ## 3. `/home` — User Home Directories
@@ -51,6 +54,8 @@ Normal users generally do not have permission to access or modify the contents o
 The `/home` directory is mainly used to store the personal directories of **non-root users**.
 
 Normally, every user has a separate directory under `/home`. The contents of an individual user's directory can generally be accessed by the **root user** and the respective directory owner, depending on the configured permissions.
+
+<img width="602" height="177" alt="image" src="https://github.com/user-attachments/assets/74a180ad-4c5b-4a59-96d7-53eb476e0389" />
 
 ---
 
@@ -62,6 +67,8 @@ It contains executable commands that are required for normal system operation an
 
 These commands are generally available to all users according to their permissions.
 
+<img width="1252" height="747" alt="image" src="https://github.com/user-attachments/assets/325bc550-592a-461f-876a-67f9ec7b51f7" />
+
 ---
 
 ## 5. `/sbin` — System Binary Files
@@ -71,6 +78,8 @@ These commands are generally available to all users according to their permissio
 It contains commands mainly intended for **system administration**, maintenance, and troubleshooting.
 
 Many of these commands require **root or elevated privileges** to perform administrative operations.
+
+<img width="1170" height="787" alt="image" src="https://github.com/user-attachments/assets/bda45c2c-8c3c-451b-8178-bb825a60ce4b" />
 
 ---
 
@@ -89,6 +98,8 @@ It provides information related to:
 - System resources
 
 The information available in `/proc` is dynamic and can change while the system is running.
+
+<img width="1410" height="642" alt="image" src="https://github.com/user-attachments/assets/f2f47789-57b9-4617-ae77-e5d2a2dcbb22" />
 
 ---
 
@@ -115,6 +126,8 @@ Once the real root file system is available, the temporary environment is no lon
 Bootloader configuration contains information used by the bootloader to locate the kernel and determine which boot options should be passed during startup.
 
 **GRUB** and **EFI-related configuration** are examples associated with the boot process.
+
+<img width="1402" height="237" alt="image" src="https://github.com/user-attachments/assets/1420b77c-7a18-4054-9952-dcf6bd763ae8" />
 
 ---
 
@@ -144,6 +157,8 @@ Character devices handle data as a stream of characters. Examples include device
 
 They are represented using **`c`**.
 
+<img width="1517" height="378" alt="image" src="https://github.com/user-attachments/assets/7333286f-c1c6-4458-a3bc-337de92c683b" />
+
 ---
 
 ## 9. `/mnt` — Mount Directory
@@ -170,11 +185,15 @@ The `/etc` directory contains important **system-wide configuration files**.
 
 These files are generally text-based and control various aspects of the operating system and installed services.
 
+<img width="1397" height="790" alt="image" src="https://github.com/user-attachments/assets/91bbf3d3-9d8f-481f-99da-99313e44bd50" />
+
 Some important examples are:
 
 ### `/etc/passwd`
 
 This file contains essential information about user accounts, including user-related information and the user's default login shell.
+
+<img width="1235" height="786" alt="image" src="https://github.com/user-attachments/assets/d89560b2-d073-42ca-b396-cce1fcb531f7" />
 
 ### `/etc/fstab`
 
@@ -182,11 +201,15 @@ This file contains essential information about user accounts, including user-rel
 
 It contains configuration information that tells Linux how storage devices and file systems should be mounted during system startup.
 
+<img width="1208" height="360" alt="image" src="https://github.com/user-attachments/assets/2cdf934b-0c95-46c5-b2ff-63e4834e62ef" />
+
 ### `/etc/hosts`
 
 The `/etc/hosts` file provides a local mapping between **IP addresses and hostnames**.
 
 It can therefore work as a simple local name-resolution mechanism without depending entirely on DNS.
+
+<img width="1015" height="82" alt="image" src="https://github.com/user-attachments/assets/f4e681e0-5c22-41ea-87bb-3137c8c46f09" />
 
 ---
 
