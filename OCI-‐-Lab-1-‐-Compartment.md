@@ -60,6 +60,6 @@ We can create seven layers of compartments, including the root compartment.
 
 <img width="1907" height="832" alt="image" src="https://github.com/user-attachments/assets/61bcd2a3-bda5-45d7-b9a4-e6110b82554c" />
 
-## **Create two child compartments in the application compartment.
+## **Create two child compartments in the application compartment**
 
 <img width="1520" height="696" alt="image" src="https://github.com/user-attachments/assets/7a1ccdf0-f7cb-4683-9368-473df069adac" />
