@@ -63,3 +63,9 @@ We can create seven layers of compartments, including the root compartment.
 ## **Create two child compartments in the application compartment**
 
 <img width="1520" height="696" alt="image" src="https://github.com/user-attachments/assets/7a1ccdf0-f7cb-4683-9368-473df069adac" />
+
+## **Explanation of Child Compartments in OCI**
+
+In Oracle Cloud Infrastructure (OCI), child compartments are compartments created inside a parent compartment. They help you organize and manage cloud resources such as Compute Instances, Virtual Cloud Networks (VCNs), storage, and databases.
+
+<img width="1222" height="382" alt="image" src="https://github.com/user-attachments/assets/329c81ce-609b-4914-a231-b6fed542838b" />
