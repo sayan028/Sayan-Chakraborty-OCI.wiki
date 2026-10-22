@@ -19,3 +19,19 @@ Think of it like an extra hard disk that you connect to your computer. Similarly
 * Choose the appropriate region for your compute instance.
 
 <img width="1527" height="597" alt="image" src="https://github.com/user-attachments/assets/e52acc9f-2399-433b-b2f0-1a98e43f87d3" />
+
+## **Step 2: Start the Creation Process**
+
+Click Create Block Volume to open the configuration page.
+
+<img width="1270" height="442" alt="image" src="https://github.com/user-attachments/assets/b851eebf-5a67-47ab-9e61-53f6944290fd" />
+
+## **Step 3: Enter the Volume Details**
+
+* **Name:** Enter a meaningful name, such as hub_data_volume.
+
+* **Compartment:** Select hub_compute_storage_compartment.
+
+* **Availability Domain:** Choose the same availability domain as the compute instance to which you plan to attach the volume.
+
+
