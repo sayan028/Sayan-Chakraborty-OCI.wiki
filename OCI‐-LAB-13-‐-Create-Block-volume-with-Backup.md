@@ -107,3 +107,4 @@ It protects the data stored in your replica.
 <img width="358" height="102" alt="image" src="https://github.com/user-attachments/assets/8fae609d-3164-4858-b5ac-33ba9c13b46c" />
 <img width="740" height="270" alt="image" src="https://github.com/user-attachments/assets/e8996fe8-32ac-423c-b290-aed30f2a16e8" />
 
+# **Attach Block Volume to an Instance via PuTTY**
