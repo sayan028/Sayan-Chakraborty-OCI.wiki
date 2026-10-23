@@ -108,3 +108,7 @@ It protects the data stored in your replica.
 <img width="740" height="270" alt="image" src="https://github.com/user-attachments/assets/e8996fe8-32ac-423c-b290-aed30f2a16e8" />
 
 # **Attach Block Volume to an Instance via PuTTY**
+
+## **1. Open PuTTY and check existing volumes in the server using `lsblk`(list of block devices). This displays detailed information about all available storage devices.**
+<img width="1037" height="363" alt="image" src="https://github.com/user-attachments/assets/27f9d763-78f6-46e4-bebf-8ed69ae73440" />
+
