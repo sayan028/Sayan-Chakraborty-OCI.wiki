@@ -125,4 +125,196 @@ It protects the data stored in your replica.
 <img width="1025" height="242" alt="image" src="https://github.com/user-attachments/assets/79c4d879-f54e-456d-839d-3b1dd257aae0" />
 <img width="1006" height="315" alt="image" src="https://github.com/user-attachments/assets/28aaf33a-f73d-4436-964f-6a5af8cc4a75" />
 
-## **5. 
+# **Partition, Configure LVM and Mount the Disk**
+
+## Overview
+
+In this guide, we will configure an OCI Block Volume on a Linux server using Logical Volume Manager (LVM). The process includes creating a disk partition, preparing a Physical Volume (PV), creating a Volume Group (VG), allocating a Logical Volume (LV), formatting it, and mounting it permanently.
+
+> **Note:** The examples below use `/dev/sdb` as the attached block device and `/u01` as the mount point. Confirm your actual device name before running the commands.
+
+## 1. Create a Disk Partition
+
+First, switch to the root user and open the `fdisk` utility to create a partition on the attached disk.
+
+```bash
+[opc@hub-server1 ~]$ sudo su root
+[opc@hub-server1 ~]$ fdisk /dev/sdb
+```
+
+Inside `fdisk`, follow these steps:
+
+1. Enter `m` to display the available commands.
+2. Enter `n` to create a new partition.
+3. Press Enter to accept the default partition number and sector values.
+4. Enter `w` to save the partition table and exit.
+
+After completing these steps, the new partition should be available as `/dev/sdb1`.
+
+## 2. Create a Physical Volume (PV)
+
+A Physical Volume is the disk or partition that LVM prepares for storage management. Use the following command to initialize the new partition.
+
+```bash
+[opc@hub-server1 ~]$ pvcreate /dev/sdb1
+```
+
+To check the Physical Volume details, run:
+
+```bash
+[opc@hub-server1 ~]$ pvdisplay /dev/sdb1
+```
+
+This displays information about the initialized partition, including its size and LVM properties.
+
+## 3. Create a Volume Group (VG)
+
+A Volume Group combines one or more Physical Volumes into a shared storage pool. We will create a group named `vg_u01` using `/dev/sdb1`.
+
+```bash
+[opc@hub-server1 ~]$ vgcreate vg_u01 /dev/sdb1
+```
+
+Verify the Volume Group configuration with:
+
+```bash
+[opc@hub-server1 ~]$ vgdisplay vg_u01
+```
+
+The output provides details about the group, including its total capacity and the number of Physical Extents (PEs) available for allocation.
+
+## 4. Create a Logical Volume (LV)
+
+A Logical Volume is created from the available capacity in a Volume Group. In this example, we will create an LV named `lv_u01` inside `vg_u01`.
+
+```bash
+[opc@hub-server1 ~]$ lvcreate -l 12799 -n lv_u01 vg_u01
+```
+
+**Command parameters:**
+
+- `-l 12799` — Allocates 12,799 logical extents to the volume.
+- `-n lv_u01` — Sets the name of the Logical Volume to `lv_u01`.
+- `vg_u01` — Specifies the Volume Group from which storage is allocated.
+
+If each extent is 4 MiB, the resulting volume will be approximately 50 GiB.
+
+To inspect the created volume, use:
+
+```bash
+[opc@hub-server1 ~]$ lsblk
+```
+
+You can also check the device mapping with:
+
+```bash
+[opc@hub-server1 ~]$ ls -l /dev/mapper/vg_u01-lv_u01
+```
+
+The Logical Volume is now available as a device under `/dev/mapper/`.
+
+## 5. Create an ext4 File System
+
+Before storing files on the Logical Volume, format it with a file system. In this example, we will use ext4.
+
+```bash
+[opc@hub-server1 ~]$ mkfs.ext4 /dev/mapper/vg_u01-lv_u01
+```
+
+This command creates an ext4 file system on the Logical Volume.
+
+**Warning:** Formatting a device can destroy existing data. Verify the target device carefully before running this command.
+
+## 6. Create a Mount Point and Mount the Volume
+
+A mount point is a directory through which Linux accesses a file system. We will use `/u01` for this purpose.
+
+Create the directory:
+
+```bash
+[opc@hub-server1 ~]$ mkdir /u01
+```
+
+Check the available disks and logical volumes:
+
+```bash
+[opc@hub-server1 ~]$ lsblk
+```
+
+Mount the Logical Volume at `/u01`:
+
+```bash
+[opc@hub-server1 ~]$ mount -t ext4 /dev/mapper/vg_u01-lv_u01 /u01
+```
+
+Verify that the file system is mounted:
+
+```bash
+[opc@hub-server1 ~]$ df -h
+```
+
+The output should show the mounted file system and its capacity. The volume is now accessible through `/u01`.
+
+## 7. Configure Permanent Mounting
+
+A manually mounted file system may not be mounted automatically after a server reboot. To make the mount persistent, add an entry to `/etc/fstab`.
+
+Open the file for editing:
+
+```bash
+[opc@hub-server1 ~]$ sudo vi /etc/fstab
+```
+
+Add the following entry at the end of the file:
+
+```text
+/dev/mapper/vg_u01-lv_u01 /u01 ext4 defaults,_netdev,nofail 0 2
+```
+
+**Explanation of the entry:**
+
+- `/dev/mapper/vg_u01-lv_u01` — The Logical Volume device.
+- `/u01` — The mount point.
+- `ext4` — The file system type.
+- `defaults,_netdev,nofail` — Mount options, including allowing the system to continue booting if this mount fails.
+- `0` — Disables the dump utility for this entry.
+- `2` — Sets the file system check order after the root file system.
+
+To save the changes and exit `vi`, press `Esc`, type `:wq`, and press Enter.
+
+```bash
+[opc@hub-server1 ~]$ :wq
+```
+
+## 8. Verify the Permanent Mount
+
+After updating `/etc/fstab`, test the configuration without rebooting the server.
+
+```bash
+[opc@hub-server1 ~]$ sudo mount -a
+```
+
+If no errors appear, check the mounted file systems:
+
+```bash
+[opc@hub-server1 ~]$ df -h
+```
+
+For a final verification, reboot the server during an appropriate maintenance window and run `df -h` again after it starts.
+
+The `/u01` file system should mount automatically if the configuration is correct.
+
+## Final Result
+
+The OCI Block Volume has been prepared and configured using LVM. The workflow covers:
+
+1. Creating a disk partition.
+2. Initializing a Physical Volume.
+3. Creating a Volume Group.
+4. Allocating a Logical Volume.
+5. Formatting the volume with ext4.
+6. Mounting it at `/u01`.
+7. Configuring persistent mounting through `/etc/fstab`.
+8. Verifying the mount configuration.
+
+This setup provides a structured way to manage block storage on a Linux server using LVM.
