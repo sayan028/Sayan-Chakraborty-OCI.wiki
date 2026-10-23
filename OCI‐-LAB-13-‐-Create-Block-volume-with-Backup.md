@@ -141,6 +141,8 @@ First, switch to the root user and open the `fdisk` utility to create a partitio
 [opc@hub-server1 ~]$ sudo su root
 [opc@hub-server1 ~]$ fdisk /dev/sdb
 ```
+<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/650d10a0-b8f5-46fd-8d2a-f42bd130348c" />
+<img width="1312" height="1199" alt="image" src="https://github.com/user-attachments/assets/54462021-54e9-444f-9414-b0849f2cd498" />
 
 Inside `fdisk`, follow these steps:
 
@@ -150,6 +152,7 @@ Inside `fdisk`, follow these steps:
 4. Enter `w` to save the partition table and exit.
 
 After completing these steps, the new partition should be available as `/dev/sdb1`.
+<img width="2057" height="764" alt="image" src="https://github.com/user-attachments/assets/04fd5a44-8225-449f-b79f-fbecd7485cd0" />
 
 ## 2. Create a Physical Volume (PV)
 
