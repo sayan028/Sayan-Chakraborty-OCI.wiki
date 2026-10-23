@@ -120,3 +120,9 @@ It protects the data stored in your replica.
 ## **3. To attach a new block volume to an instance copy iSCSI `Connect` command and paste into terminal and hit enter**
 <img width="842" height="172" alt="image" src="https://github.com/user-attachments/assets/bfefb4b0-32c9-40ce-8295-d80408f6beae" />
 <img width="1030" height="287" alt="image" src="https://github.com/user-attachments/assets/0154d0c5-fae4-47dd-9a6d-518cb21d6506" />
+
+## **4. Verify attachment using lsblk command and also run df -h to check if it's mounted and you will see it's not mounted**
+<img width="1025" height="242" alt="image" src="https://github.com/user-attachments/assets/79c4d879-f54e-456d-839d-3b1dd257aae0" />
+<img width="1006" height="315" alt="image" src="https://github.com/user-attachments/assets/28aaf33a-f73d-4436-964f-6a5af8cc4a75" />
+
+## **5. 
