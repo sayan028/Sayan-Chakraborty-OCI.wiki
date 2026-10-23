@@ -141,8 +141,8 @@ First, switch to the root user and open the `fdisk` utility to create a partitio
 [opc@hub-server1 ~]$ sudo su root
 [opc@hub-server1 ~]$ fdisk /dev/sdb
 ```
-<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/650d10a0-b8f5-46fd-8d2a-f42bd130348c" />
-<img width="1312" height="1199" alt="image" src="https://github.com/user-attachments/assets/54462021-54e9-444f-9414-b0849f2cd498" />
+<img width="877" height="253" alt="image" src="https://github.com/user-attachments/assets/6c62dcb7-e028-4337-9e4b-760e2a203ce3" />
+<img width="617" height="782" alt="image" src="https://github.com/user-attachments/assets/b66fd2dd-51ac-4c91-92d7-dac7b6292624" />
 
 Inside `fdisk`, follow these steps:
 
@@ -152,7 +152,7 @@ Inside `fdisk`, follow these steps:
 4. Enter `w` to save the partition table and exit.
 
 After completing these steps, the new partition should be available as `/dev/sdb1`.
-<img width="2057" height="764" alt="image" src="https://github.com/user-attachments/assets/04fd5a44-8225-449f-b79f-fbecd7485cd0" />
+<img width="1093" height="393" alt="image" src="https://github.com/user-attachments/assets/85bcf076-ee80-4e7a-8dac-507818346035" />
 
 ## 2. Create a Physical Volume (PV)
 
@@ -161,12 +161,14 @@ A Physical Volume is the disk or partition that LVM prepares for storage managem
 ```bash
 [opc@hub-server1 ~]$ pvcreate /dev/sdb1
 ```
+<img width="728" height="120" alt="image" src="https://github.com/user-attachments/assets/54f46fb7-de16-4e02-9080-f2e3cfb7263f" />
 
 To check the Physical Volume details, run:
 
 ```bash
 [opc@hub-server1 ~]$ pvdisplay /dev/sdb1
 ```
+<img width="822" height="302" alt="image" src="https://github.com/user-attachments/assets/63c1ae5c-ef4f-475d-93e1-249148a5f017" />
 
 This displays information about the initialized partition, including its size and LVM properties.
 
@@ -177,12 +179,14 @@ A Volume Group combines one or more Physical Volumes into a shared storage pool.
 ```bash
 [opc@hub-server1 ~]$ vgcreate vg_u01 /dev/sdb1
 ```
+<img width="727" height="113" alt="image" src="https://github.com/user-attachments/assets/8799302c-d122-4b0e-bab3-b3fb367f93b8" />
 
 Verify the Volume Group configuration with:
 
 ```bash
 [opc@hub-server1 ~]$ vgdisplay vg_u01
 ```
+<img width="830" height="313" alt="image" src="https://github.com/user-attachments/assets/cf7a1d5f-e6ea-4e4a-8dc4-013970301a29" />
 
 The output provides details about the group, including its total capacity and the number of Physical Extents (PEs) available for allocation.
 
