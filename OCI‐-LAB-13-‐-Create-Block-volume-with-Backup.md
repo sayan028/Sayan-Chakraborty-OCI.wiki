@@ -28,19 +28,26 @@ Click Create Block Volume to open the configuration page.
 
 ## **Step 3: Enter the Volume Details**
 
-* **Name:** Enter a meaningful name, such as hub_data_volume.
+* **Name:** Enter a meaningful name, such as biston-blockvolume.
 
 * **Compartment:** Select hub_compute_storage_compartment.
 
 * **Availability Domain:** Choose the same availability domain as the compute instance to which you plan to attach the volume.
 
-## **Step 4: Configure Size and Performance**
+<img width="917" height="310" alt="image" src="https://github.com/user-attachments/assets/2aedf61e-a16f-4835-a074-86087df9d6d8" />
 
-Under the volume size and performance settings, select the required configuration.
+## **Step 4: Configure Volume Size and Performance**
 
-* Volume Size: Specify the storage capacity according to your requirements.
+Under the volume size and performance settings, section there are two options Default and Custom to customize the block volume select Custom which takes two inputs Volume size (in GB) and VPUs type
+* Default
+<img width="663" height="418" alt="image" src="https://github.com/user-attachments/assets/6ea12567-fc3b-40b6-a002-8e65b47cbdb8" />
 
-* Volume Performance: Choose the appropriate performance level based on the expected workload.
+* Volume size (in GB): ranges from 50 GB to 32 TB and volume performance varies with volume size
+<img width="1080" height="257" alt="image" src="https://github.com/user-attachments/assets/ecb4ff73-b340-48f3-8e39-584be2d0295a" />
 
-OCI provides different performance options, and the available settings may depend on the volume configuration and region.
+## **Step 5: Target volume performance**
+Represented in VPU (Volume Performance Unit) select a preferred option from the VPUs type dropdown.
+<img width="1007" height="491" alt="image" src="https://github.com/user-attachments/assets/369889be-6024-4be5-bf0c-80e54af4d7ef" />
+
+
 
