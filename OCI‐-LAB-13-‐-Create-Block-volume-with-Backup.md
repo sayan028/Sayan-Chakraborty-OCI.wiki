@@ -34,4 +34,13 @@ Click Create Block Volume to open the configuration page.
 
 * **Availability Domain:** Choose the same availability domain as the compute instance to which you plan to attach the volume.
 
+## **Step 4: Configure Size and Performance**
+
+Under the volume size and performance settings, select the required configuration.
+
+* Volume Size: Specify the storage capacity according to your requirements.
+
+* Volume Performance: Choose the appropriate performance level based on the expected workload.
+
+OCI provides different performance options, and the available settings may depend on the volume configuration and region.
 
