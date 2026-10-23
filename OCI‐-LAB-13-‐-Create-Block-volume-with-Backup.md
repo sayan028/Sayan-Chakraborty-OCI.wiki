@@ -72,3 +72,5 @@ It protects the data stored in your replica.
 
 ## **Step 8: Finally click on Create block volume**
 <img width="507" height="170" alt="image" src="https://github.com/user-attachments/assets/6c4638c8-c230-46c0-b312-d450a4d7887b" />
+<img width="1306" height="627" alt="image" src="https://github.com/user-attachments/assets/adc9238e-40c3-4f4a-9af7-6cf8fa11a7e5" />
+<img width="1306" height="623" alt="image" src="https://github.com/user-attachments/assets/16588767-17e8-42d1-997e-5ecbcd3255c9" />
