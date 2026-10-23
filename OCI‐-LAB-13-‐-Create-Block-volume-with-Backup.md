@@ -74,3 +74,36 @@ It protects the data stored in your replica.
 <img width="507" height="170" alt="image" src="https://github.com/user-attachments/assets/6c4638c8-c230-46c0-b312-d450a4d7887b" />
 <img width="1306" height="627" alt="image" src="https://github.com/user-attachments/assets/adc9238e-40c3-4f4a-9af7-6cf8fa11a7e5" />
 <img width="1306" height="623" alt="image" src="https://github.com/user-attachments/assets/16588767-17e8-42d1-997e-5ecbcd3255c9" />
+
+# **Attach Block Volume to an Instance in OCI**
+
+## **Step 1: Click on Navigation menu -> then Storage -> then Block volumes**
+<img width="1527" height="597" alt="image" src="https://github.com/user-attachments/assets/e52acc9f-2399-433b-b2f0-1a98e43f87d3" />
+
+## **Step 2: On the Block volumes page in the right side of Applied filters click on compartment selection dropdown and select the storage compartment in which you created block volume.**
+<img width="797" height="501" alt="image" src="https://github.com/user-attachments/assets/3f043f42-dd3c-4423-a326-273ec277eb3c" />
+
+## **Step 3: Now click on the block volume name**
+<img width="1270" height="491" alt="image" src="https://github.com/user-attachments/assets/22b66dcb-c240-4de9-8590-66f02d144811" />
+
+## **Step 4: On the new page click on Attached instances**
+<img width="1250" height="375" alt="image" src="https://github.com/user-attachments/assets/460c70a1-da2d-4dc6-b1ff-57858f96bc10" />
+
+## **Step 5: Click on Attach to instance**
+<img width="1212" height="290" alt="image" src="https://github.com/user-attachments/assets/8f14df85-7585-43c8-9496-8051d1a30d7b" />
+
+## **Step 6: Select Attachment type**
+* **iSCSI:** Difficult to setup but provides maximum performance and compatible with Bare Metal & Virtual Machines
+* **Paravirtualized:** Easy to setup and provides good performance but only compatible with Virtual Machines
+<img width="1476" height="281" alt="image" src="https://github.com/user-attachments/assets/a6eafb95-9ef1-4d54-ab66-3de2e5041c30" />
+
+## **Step 7: Select Access type**
+<img width="1463" height="277" alt="image" src="https://github.com/user-attachments/assets/7b9a3009-3527-4bef-9a59-3c51b081a86d" />
+
+## **Step 8: Select the instance, then choose the compute compartment name from the dropdown, and lastly choose the instance name.**
+<img width="855" height="457" alt="image" src="https://github.com/user-attachments/assets/50444ab7-705e-4097-b0cf-5ad62789eb8f" />
+
+## **Step 9: Click Attach, and it will ask you to run the block volume's iSCSI commands.**
+<img width="358" height="102" alt="image" src="https://github.com/user-attachments/assets/8fae609d-3164-4858-b5ac-33ba9c13b46c" />
+<img width="740" height="270" alt="image" src="https://github.com/user-attachments/assets/e8996fe8-32ac-423c-b290-aed30f2a16e8" />
+
