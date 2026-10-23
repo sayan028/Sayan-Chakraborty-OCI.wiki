@@ -110,8 +110,13 @@ It protects the data stored in your replica.
 # **Attach Block Volume to an Instance via PuTTY**
 
 ## **1. Open PuTTY and check existing volumes in the server using `lsblk`(list of block devices). This displays detailed information about all available storage devices.**
+* **sda is a disk inside which there are three partitions sda1, sda2, and sda3.**
 <img width="1037" height="363" alt="image" src="https://github.com/user-attachments/assets/27f9d763-78f6-46e4-bebf-8ed69ae73440" />
-### **sda** is a disk inside which there are three partitions **sda1**, **sda2**, and **sda3**
 
 ## **2. To attach or detach run iSCSI commands in PuTTY terminal and to view iSCSI commands locate the instance in the list of Attached instances for a volume and click on three dots actions menu in the right and click on iSCSI commands & information**
 <img width="1492" height="695" alt="image" src="https://github.com/user-attachments/assets/2ee53336-9ab0-4a82-afc0-d2b3fddb3a8e" />
+<img width="1211" height="586" alt="image" src="https://github.com/user-attachments/assets/d537ff88-9945-40c5-83b7-8ec32a27726d" />
+
+## **3. To attach a new block volume to an instance copy iSCSI `Connect` command and paste into terminal and hit enter**
+<img width="842" height="172" alt="image" src="https://github.com/user-attachments/assets/bfefb4b0-32c9-40ce-8295-d80408f6beae" />
+<img width="1030" height="287" alt="image" src="https://github.com/user-attachments/assets/0154d0c5-fae4-47dd-9a6d-518cb21d6506" />
