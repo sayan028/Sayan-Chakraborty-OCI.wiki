@@ -55,10 +55,11 @@ select storage compartment in Select backup policy compartment dropdown and in S
 <img width="1032" height="137" alt="image" src="https://github.com/user-attachments/assets/ff9cfed5-d013-4798-86c1-5b44fb527587" />
 
 * **Gold:** Daily incremental backups at midnight
-<img width="1575" height="241" alt="image" src="https://github.com/user-attachments/assets/7c6ac2b8-dec1-47b2-a849-42a00934261c" />
+<img width="1270" height="206" alt="image" src="https://github.com/user-attachments/assets/e4da51c1-97de-431e-bc83-3ce180f47197" />
 
 * **Silver:** Weekly incremental backups at midnight sunday
-<img width="1576" height="251" alt="image" src="https://github.com/user-attachments/assets/4ec1e483-922e-4308-9eba-abc58a11f6c8" />
+<img width="1292" height="212" alt="image" src="https://github.com/user-attachments/assets/4bb988c7-ddf0-4987-8ab7-913a9a1dd714" />
 
 * **Bronze:** Monthly incremental backups at midnight on the 1st of the month.
-<img width="1281" height="212" alt="image" src="https://github.com/user-attachments/assets/75057ae9-dcf2-4ec7-9a07-ef2b77822431" />
+<img width="1070" height="207" alt="image" src="https://github.com/user-attachments/assets/44051450-e477-4b44-a157-4b3a7aec8639" />
+
