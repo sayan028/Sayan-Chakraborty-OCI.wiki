@@ -63,3 +63,12 @@ select storage compartment in Select backup policy compartment dropdown and in S
 * **Bronze:** Monthly incremental backups at midnight on the 1st of the month.
 <img width="1070" height="207" alt="image" src="https://github.com/user-attachments/assets/44051450-e477-4b44-a157-4b3a7aec8639" />
 
+## **Step 7: In the Cross ad/region replication section**
+It protects the data stored in your replica.
+- Oracle-managed keys: Oracle manages the encryption keys automatically. Best for beginners.
+- Customer-managed keys: You manage the encryption keys through OCI Vault, giving you more control.
+### **For your OCI practical:** Choose Oracle-managed keys.
+<img width="1362" height="377" alt="image" src="https://github.com/user-attachments/assets/99adf371-a781-433d-af75-8ad67e88c29f" />
+
+## **Step 8: Finally click on Create block volume**
+<img width="507" height="170" alt="image" src="https://github.com/user-attachments/assets/6c4638c8-c230-46c0-b312-d450a4d7887b" />
