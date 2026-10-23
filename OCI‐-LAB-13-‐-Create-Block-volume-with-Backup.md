@@ -49,5 +49,16 @@ Under the volume size and performance settings, section there are two options De
 Represented in VPU (Volume Performance Unit) select a preferred option from the VPUs type dropdown.
 <img width="1007" height="491" alt="image" src="https://github.com/user-attachments/assets/369889be-6024-4be5-bf0c-80e54af4d7ef" />
 
+## **Step 6: In the Backup policies section**
+select storage compartment in Select backup policy compartment dropdown and in Select backup policy dropdown generally we choose **Gold** option which is considered the best option for protection against data loss but according to the type of data and purpose preferred option can change like in case of testing we should generally choose **Bronze** option.
 
+<img width="1032" height="137" alt="image" src="https://github.com/user-attachments/assets/ff9cfed5-d013-4798-86c1-5b44fb527587" />
 
+* **Gold:** Daily incremental backups at midnight
+<img width="1575" height="241" alt="image" src="https://github.com/user-attachments/assets/7c6ac2b8-dec1-47b2-a849-42a00934261c" />
+
+* **Silver:** Weekly incremental backups at midnight sunday
+<img width="1576" height="251" alt="image" src="https://github.com/user-attachments/assets/4ec1e483-922e-4308-9eba-abc58a11f6c8" />
+
+* **Bronze:** Monthly incremental backups at midnight on the 1st of the month.
+<img width="1281" height="212" alt="image" src="https://github.com/user-attachments/assets/75057ae9-dcf2-4ec7-9a07-ef2b77822431" />
