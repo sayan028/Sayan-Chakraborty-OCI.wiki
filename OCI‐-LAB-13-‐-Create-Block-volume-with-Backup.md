@@ -204,6 +204,8 @@ A Logical Volume is created from the available capacity in a Volume Group. In th
 - `-n lv_u01` — Sets the name of the Logical Volume to `lv_u01`.
 - `vg_u01` — Specifies the Volume Group from which storage is allocated.
 
+<img width="757" height="78" alt="image" src="https://github.com/user-attachments/assets/7bc23b17-01d7-4627-8064-aeb41416ca96" />
+
 If each extent is 4 MiB, the resulting volume will be approximately 50 GiB.
 
 To inspect the created volume, use:
@@ -211,12 +213,14 @@ To inspect the created volume, use:
 ```bash
 [opc@hub-server1 ~]$ lsblk
 ```
+<img width="725" height="297" alt="image" src="https://github.com/user-attachments/assets/913f0083-7a55-43ce-9a65-e111d6fd5223" />
 
 You can also check the device mapping with:
 
 ```bash
 [opc@hub-server1 ~]$ ls -l /dev/mapper/vg_u01-lv_u01
 ```
+<img width="980" height="85" alt="image" src="https://github.com/user-attachments/assets/02a563bd-a1c0-4948-8dc8-97d573874c56" />
 
 The Logical Volume is now available as a device under `/dev/mapper/`.
 
@@ -227,6 +231,7 @@ Before storing files on the Logical Volume, format it with a file system. In thi
 ```bash
 [opc@hub-server1 ~]$ mkfs.ext4 /dev/mapper/vg_u01-lv_u01
 ```
+<img width="1055" height="362" alt="image" src="https://github.com/user-attachments/assets/075d3ab3-040b-4f6f-a895-e5a2311b51dc" />
 
 This command creates an ext4 file system on the Logical Volume.
 
@@ -247,14 +252,16 @@ Check the available disks and logical volumes:
 ```bash
 [opc@hub-server1 ~]$ lsblk
 ```
+<img width="722" height="321" alt="image" src="https://github.com/user-attachments/assets/9e08a3ed-7a6f-46d5-96ba-e75f7e520395" />
 
 Mount the Logical Volume at `/u01`:
 
 ```bash
 [opc@hub-server1 ~]$ mount -t ext4 /dev/mapper/vg_u01-lv_u01 /u01
 ```
-
 Verify that the file system is mounted:
+
+<img width="977" height="365" alt="image" src="https://github.com/user-attachments/assets/22fd2f99-0006-423a-a423-ca91ba063227" />
 
 ```bash
 [opc@hub-server1 ~]$ df -h
@@ -271,12 +278,14 @@ Open the file for editing:
 ```bash
 [opc@hub-server1 ~]$ sudo vi /etc/fstab
 ```
+<img width="1402" height="775" alt="image" src="https://github.com/user-attachments/assets/c10365f5-d925-40e9-b13e-29fdd11c6b08" />
 
 Add the following entry at the end of the file:
 
 ```text
 /dev/mapper/vg_u01-lv_u01 /u01 ext4 defaults,_netdev,nofail 0 2
 ```
+<img width="1448" height="756" alt="image" src="https://github.com/user-attachments/assets/57a7d5d2-d618-42f9-9d7e-3bcf34908aa8" />
 
 **Explanation of the entry:**
 
@@ -310,6 +319,8 @@ If no errors appear, check the mounted file systems:
 For a final verification, reboot the server during an appropriate maintenance window and run `df -h` again after it starts.
 
 The `/u01` file system should mount automatically if the configuration is correct.
+
+<img width="986" height="363" alt="image" src="https://github.com/user-attachments/assets/a43d93f7-d651-4968-b9f3-f37319709781" />
 
 ## Final Result
 
