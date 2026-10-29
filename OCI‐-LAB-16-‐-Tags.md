@@ -47,35 +47,37 @@ Sign in to the OCI Console and navigate to:
 
 `Navigation Menu → Governance & Administration → Tag Namespaces`
 
+<img width="1214" height="490" alt="image" src="https://github.com/user-attachments/assets/b11aeb77-7942-4af3-bc51-916b057b7a3e" />
+
 ### Step 2: Create a Tag Namespace
 
 Click **Create tag namespace** to start creating a new namespace.
 
-*[Insert Screenshot 1: Create Tag Namespace page]*
+<img width="1006" height="313" alt="image" src="https://github.com/user-attachments/assets/ed8cd7fc-df35-46a6-9b8f-02509cd92b3f" />
 
 ### Step 3: Enter Namespace Details
 
 Select the `root` compartment if you want the namespace to be available across the tenancy, subject to the applicable permissions. Enter the namespace name and its description, then click **Create**.
 
-*[Insert Screenshot 2: Namespace name and description]*
+<img width="1506" height="646" alt="image" src="https://github.com/user-attachments/assets/b82ab577-e24b-4794-8425-6bcd291979f4" />
 
 ### Step 4: Open the Namespace
 
 After the namespace has been created, click its name to open the namespace details page.
 
-*[Insert Screenshot 3: Created Tag Namespace]*
+<img width="1006" height="370" alt="image" src="https://github.com/user-attachments/assets/343d4fb7-cbe7-47af-8e9e-06be53ae5ff8" />
 
 ### Step 5: Create a Tag Key Definition
 
 Click **Create tag key definition** to define a new tag key within the selected namespace.
 
-*[Insert Screenshot 4: Create Tag Key Definition]*
+<img width="1014" height="469" alt="image" src="https://github.com/user-attachments/assets/411760c5-3dca-4996-accd-842218abb28a" />
 
 ### Step 6: Configure the Tag Key
 
 Enter the required **Tag key** and its **Description**. Enable **Cost-tracking** if you intend to use this tag for cost analysis.
 
-*[Insert Screenshot 5: Tag Key Configuration]*
+<img width="1210" height="536" alt="image" src="https://github.com/user-attachments/assets/3c33d4a9-6a69-47d3-b4c7-a65d60c2e23b" />
 
 ### Step 7: Select the Tag Value Type
 
@@ -84,26 +86,24 @@ Choose one of the available value types based on your requirements.
 **Option A: A list of values**
 
 - Select **A list of values**.
-- Enter the permitted values for the tag.
 - Click **Create**.
 
 This option allows users to select from predefined values, helping maintain consistent tagging.
 
-*[Insert Screenshot 6: Tag Key with a List of Values]*
+<img width="1182" height="280" alt="image" src="https://github.com/user-attachments/assets/372f36ba-bbbd-4e6c-99c7-db0a18433b1f" />
 
 **Option B: Static value**
 
 - Select **Static value**.
-- Configure the value as required by the console.
 - Click **Create**.
 
 Use this option when the tag is intended to have a fixed value rather than a selectable list of values.
 
-*[Insert Screenshot 7: Static Value Configuration]*
+<img width="1233" height="222" alt="image" src="https://github.com/user-attachments/assets/9658fd35-be8f-4e7a-8cf7-51cdbc53669c" />
 
 ## 5. Apply Tags to a Resource
 
-In this example, we will assign a defined tag to an OCI Block Volume.
+In this example, we will assign a defined tag to an Block Volume.
 
 ### Method 1: Using a List of Values
 
@@ -112,9 +112,9 @@ In this example, we will assign a defined tag to an OCI Block Volume.
 3. Select the appropriate **Namespace**, **Key**, and **Value**.
 4. Click **Add tags** to apply the tag to the volume.
 
-*[Insert Screenshot 8: Add a Defined Tag to a Block Volume]*
+<img width="1021" height="446" alt="image" src="https://github.com/user-attachments/assets/59349291-5107-4c89-9b6b-3f49908f0f1e" />
 
-*[Insert Screenshot 9: Select Namespace, Key, and Value]*
+<img width="958" height="482" alt="image" src="https://github.com/user-attachments/assets/35a2a61e-9e05-45bc-961b-c8a49a2d5dd6" />
 
 ### Method 2: Using a Static Value
 
@@ -124,7 +124,8 @@ In this example, we will assign a defined tag to an OCI Block Volume.
 4. Enter the tag value manually, as supported by the selected tag definition.
 5. Click **Add tags** to save the changes.
 
-*[Insert Screenshot 10: Assign a Static Tag Value]*
+<img width="965" height="475" alt="image" src="https://github.com/user-attachments/assets/f168814b-84ed-429c-9303-2a13e54dc284" />
+<img width="1022" height="508" alt="image" src="https://github.com/user-attachments/assets/3b7be6ab-a4ce-468d-8a12-c44e90d116fa" />
 
 ## Conclusion
 
