@@ -13,6 +13,7 @@ Log in to the OCI Console and follow this navigation path:
 ```text
 Navigation Menu → Billing & Cost Management → Cost Management → Cost Analysis
 ```
+<img width="1102" height="481" alt="image" src="https://github.com/user-attachments/assets/9845641e-7c84-4865-a9fe-50c9e65bdb36" />
 
 The Cost Analysis page will open, allowing you to configure the billing information you want to view.
 
@@ -22,13 +23,13 @@ The Cost Analysis page will open, allowing you to configure the billing informat
 
 Choose the starting date for the period you want to analyze. The report will include data from the selected date onward.
 
-*[Insert Screenshot: Start Date Selection]*
+<img width="1177" height="497" alt="image" src="https://github.com/user-attachments/assets/d3f0b5ff-811e-42d7-a3ee-552b4676bf32" />
 
 ### End Date (UTC)
 
 Set the ending date of the reporting period. Together, the start and end dates determine the time range used in the analysis.
 
-*[Insert Screenshot: End Date Selection]*
+<img width="1262" height="491" alt="image" src="https://github.com/user-attachments/assets/cc04b4db-e7fc-4473-b1b5-3a57ca9ca779" />
 
 **Note:** The dates are based on Coordinated Universal Time (UTC).
 
@@ -41,22 +42,24 @@ Select the reporting interval according to your requirements:
 
 Choose the option that provides the appropriate level of detail for your analysis.
 
-*[Insert Screenshot: Granularity Options]*
+<img width="1368" height="523" alt="image" src="https://github.com/user-attachments/assets/1bfffa95-42fe-4f09-803a-fe854ec2e5e9" />
+<img width="1378" height="265" alt="image" src="https://github.com/user-attachments/assets/9e8783c7-09b6-47ec-9708-3bd80b01890e" />
 
 ### Show
 
 Use this filter to decide which information should appear in the report:
 
 - **Cost:** Displays expenditure associated with OCI resources.
-- **Usage:** Displays resource usage information.
+<img width="1376" height="516" alt="image" src="https://github.com/user-attachments/assets/3617b926-1a4d-4f33-a3b0-4ba98979b021" />
 
-*[Insert Screenshot: Cost and Usage Options]*
+- **Usage:** Displays resource usage information.
+<img width="1365" height="522" alt="image" src="https://github.com/user-attachments/assets/15ebd9a2-74e7-48a3-b42b-56f3df551e23" />
 
 ### Show Forecast
 
 Enable **Show Forecast** when you want to view estimated future spending alongside the available historical cost information. This can help with budgeting and planning.
 
-*[Insert Screenshot: Show Forecast Option]*
+
 
 ### Grouping Dimensions
 
@@ -71,13 +74,13 @@ Select a grouping dimension to organize the results into meaningful categories. 
 
 Grouping helps identify which areas contribute most to the overall cloud bill.
 
-*[Insert Screenshot: Grouping Dimensions]*
+
 
 ### Reset
 
 Use the **Reset** option to clear the selected filters and return the analysis settings to their default state.
 
-*[Insert Screenshot: Reset Option]*
+
 
 ## 3. Analyze the Results
 
