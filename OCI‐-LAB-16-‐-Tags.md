@@ -1,5 +1,3 @@
-# LAB 23 – Working with Tags in Oracle Cloud Infrastructure (OCI)
-
 ## Overview
 
 Tags in Oracle Cloud Infrastructure (OCI) help us classify and manage cloud resources such as compute instances, databases, block volumes, and Virtual Cloud Networks (VCNs). A tag contains a namespace, a key, and a value that can be assigned to a resource according to our requirements.
