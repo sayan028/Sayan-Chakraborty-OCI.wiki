@@ -59,7 +59,7 @@ Use this filter to decide which information should appear in the report:
 
 Enable **Show Forecast** when you want to view estimated future spending alongside the available historical cost information. This can help with budgeting and planning.
 
-
+<img width="818" height="297" alt="image" src="https://github.com/user-attachments/assets/b851ecd8-285f-490a-96d8-0538c8a11326" />
 
 ### Grouping Dimensions
 
@@ -74,13 +74,18 @@ Select a grouping dimension to organize the results into meaningful categories. 
 
 Grouping helps identify which areas contribute most to the overall cloud bill.
 
-
+<img width="758" height="522" alt="image" src="https://github.com/user-attachments/assets/d54c426c-1d62-421b-b072-587137acf21a" />
+<img width="1335" height="446" alt="image" src="https://github.com/user-attachments/assets/0a88eff4-9063-40cd-8703-9e46e822928a" />
+<img width="756" height="408" alt="image" src="https://github.com/user-attachments/assets/ebaf0366-66a0-4114-bee4-ec31bc4d9177" />
+<img width="748" height="375" alt="image" src="https://github.com/user-attachments/assets/b6abfe19-6cfe-4ec5-bdd4-bf56f840673d" />
+<img width="747" height="430" alt="image" src="https://github.com/user-attachments/assets/e641de04-034c-41ea-a662-ae568007a64d" />
+<img width="785" height="621" alt="image" src="https://github.com/user-attachments/assets/1ce2e152-c0bb-4d73-909c-f4c6acb27b88" />
 
 ### Reset
 
 Use the **Reset** option to clear the selected filters and return the analysis settings to their default state.
 
-
+<img width="766" height="382" alt="image" src="https://github.com/user-attachments/assets/3f2971dc-728b-4abc-bbe4-09c2f0a148b5" />
 
 ## 3. Analyze the Results
 
