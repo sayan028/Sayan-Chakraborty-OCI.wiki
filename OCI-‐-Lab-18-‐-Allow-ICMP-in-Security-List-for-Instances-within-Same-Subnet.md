@@ -186,3 +186,14 @@ The communication is also successful in this direction because the required ICMP
 <img width="907" height="510" alt="image" src="https://github.com/user-attachments/assets/fdd63bf3-887f-4f9d-a0ef-4d242641de4c" />
 
 ---
+## **Key Learning**
+
+Through this lab, we understood how Stateful and Stateless rules behave when controlling ICMP traffic in OCI.
+
+- Stateful Rules: OCI automatically tracks connections and allows corresponding response traffic without requiring a separate reverse-direction rule.
+- Stateless Rules: Both directions of communication must be explicitly permitted through appropriate ingress and egress rules.
+- Ingress Rules: Control incoming network traffic.
+- Egress Rules: Control outgoing network traffic.
+- ICMP: The protocol used by the ping command to test network reachability.
+
+**Conclusion:** To establish reliable ICMP communication between two instances using Stateless rules, we must configure the required ingress and egress permissions on the Security List.
