@@ -145,7 +145,6 @@ This generally means that the destination is reachable, but the TCP connection w
 | Tests Specific Port | No | Yes |
 | Connection Tracking | Depends on Security List rule type | Depends on Security List rule type |
 | Common Usage | Network troubleshooting | Application port troubleshooting |
-| Example | `ping 10.0.0.20` | `telnet 10.0.0.20 22` |
 
 ### Simple Explanation
 
