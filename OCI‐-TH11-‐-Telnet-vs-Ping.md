@@ -20,13 +20,6 @@ It works using the ICMP (Internet Control Message Protocol).
 
 When we execute the ping command, the source machine sends an ICMP Echo Request to the destination machine. If the destination allows the request and responds successfully, we receive an ICMP Echo Reply.
 
-### ICMP Types
-
-| ICMP Type | Description |
-|---|---|
-| Type 8 | Echo Request |
-| Type 0 | Echo Reply |
-
 ### Ping Command Syntax
 
 ```bash
