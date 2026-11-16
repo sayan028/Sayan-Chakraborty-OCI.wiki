@@ -120,6 +120,8 @@ Once the new TCP Ingress Rule has been saved, try connecting to the instance aga
 
 This time, the connection should be successful because the public IP address from which we are connecting matches the Source CIDR configured in the Security List.
 
+<img width="650" height="422" alt="image" src="https://github.com/user-attachments/assets/38f72b5b-779a-4e7f-860b-30b1e72812ad" />
+
 ---
 
 ## Conclusion
