@@ -50,13 +50,9 @@ Execute the following command to identify the private IP address of each instanc
 hostname -i
 ```
 
-Run this command on `bastion-server` and note down its private IP address.
+Run this command on `bastion-server` and the same command on `bastion2-server`. Note down its private IP address.
 
-*[Insert Screenshot: Private IP Address of bastion-server]*
-
-Now execute the same command on `bastion2-server` and record its private IP address.
-
-*[Insert Screenshot: Private IP Address of bastion2-server]*
+<img width="1501" height="528" alt="image" src="https://github.com/user-attachments/assets/1b728bea-6d82-48fe-ba28-97eb2f0099b4" />
 
 We will use these private IP addresses while performing the Telnet connectivity test.
 
@@ -74,7 +70,7 @@ Alternatively, open the Security section of the public subnet:
 
 `Navigation Menu > Networking > Virtual Cloud Networks > VCN (hub-vcn) > Subnets > public subnet-hub-vcn > Security`
 
-*[Insert Screenshot: Security List Navigation]*
+<img width="1326" height="530" alt="image" src="https://github.com/user-attachments/assets/3dbbce7b-05f1-4d09-bfb2-1d18e3d324a3" />
 
 ### Configure the TCP Ingress Rule
 
@@ -93,7 +89,7 @@ Configure the rule with the following parameters:
 
 This rule permits incoming TCP connections on port `22` from instances within the specified subnet.
 
-*[Insert Screenshot: TCP Ingress Rule Configuration]*
+<img width="1252" height="393" alt="image" src="https://github.com/user-attachments/assets/eb19abc2-a45d-43db-8abd-ed4a1543aada" />
 
 ### Configure the Egress Rule
 
@@ -103,13 +99,34 @@ If the default Egress Rule already permits all outgoing traffic, no additional E
 
 For a more restricted configuration, ensure that the required TCP traffic towards the destination subnet is permitted.
 
-*[Insert Screenshot: Security List Egress Configuration]*
+<img width="1231" height="332" alt="image" src="https://github.com/user-attachments/assets/b31a2736-80be-42cf-831a-bfcf4a71b972" />
 
 **Note:** When using Stateful rules, OCI automatically permits matching return traffic for an established connection. With Stateless rules, the required traffic must be permitted independently in both directions.
 
 ---
 
-## 5. Test Connectivity Using Telnet
+## 5. Download the Telnet application in putty
+In Root access write command
+
+```bash
+yum install telnet
+```
+For user access
+
+```bash
+sudo yum install telnet
+```
+<img width="850" height="813" alt="image" src="https://github.com/user-attachments/assets/edc9a829-017a-4fba-b062-da6f109f7d98" />
+<img width="795" height="813" alt="image" src="https://github.com/user-attachments/assets/2392657a-7f01-4334-bdb6-d7820b2ef3c7" />
+
+## 6. Change in security list
+
+Add TCP rules of the instance CIDR with port 22
+
+<img width="1206" height="474" alt="image" src="https://github.com/user-attachments/assets/b406a7af-a74e-48c2-9168-b5d17ed41e4b" />
+<img width="1246" height="500" alt="image" src="https://github.com/user-attachments/assets/4d1f01be-b1ec-4ae3-8171-81cd10f02bdf" />
+
+##7. Test Connectivity Using Telnet
 
 Now that we have identified the private IP addresses and checked the Security List configuration, we can perform the connectivity test.
 
@@ -123,7 +140,7 @@ telnet <Private-IP-of-bastion2-server> 22
 
 Replace `<Private-IP-of-bastion2-server>` with the actual private IP address of the destination instance.
 
-*[Insert Screenshot: Execute Telnet Command from bastion-server]*
+<img width="727" height="503" alt="image" src="https://github.com/user-attachments/assets/e1c06eb6-85e3-4bfe-a4a1-c7a3f9bb7af6" />
 
 ### Successful Connection
 
@@ -137,8 +154,6 @@ Escape character is '^]'.
 
 This indicates that the TCP connection to port `22` has been successfully established.
 
-*[Insert Screenshot: Successful Telnet Connection]*
-
 ### Close the Telnet Session
 
 To exit the Telnet session:
@@ -150,11 +165,11 @@ To exit the Telnet session:
 quit
 ```
 
-*[Insert Screenshot: Exit Telnet Session]*
+<img width="730" height="297" alt="image" src="https://github.com/user-attachments/assets/89b365cb-c461-4c20-b50b-a55d71993c9a" />
 
 ---
 
-## 6. Test Connectivity in the Opposite Direction
+## 8. Test Connectivity in the Opposite Direction
 
 Now we will perform the same test from `bastion2-server` towards `bastion-server`.
 
@@ -166,15 +181,11 @@ telnet <Private-IP-of-bastion-server> 22
 
 Replace the placeholder with the actual private IP address of `bastion-server`.
 
-*[Insert Screenshot: Telnet Command from bastion2-server]*
-
-If the required Security List rules permit the connection, Telnet should successfully establish a TCP connection with port `22`.
-
-*[Insert Screenshot: Successful Telnet Connection from bastion2-server]*
+<img width="752" height="192" alt="image" src="https://github.com/user-attachments/assets/593698a8-2d7f-4291-889c-ca09dc58eebc" />
 
 ---
 
-## 7. Understanding Telnet Connection Errors
+## 9. Understanding Telnet Connection Errors
 
 If the TCP connection cannot be established, Telnet may display different error messages.
 
@@ -215,7 +226,7 @@ Possible reasons include:
 
 ---
 
-## 8. Difference Between Ping and Telnet
+## 9. Difference Between Ping and Telnet
 
 Both commands are useful for network troubleshooting, but they test different things.
 
