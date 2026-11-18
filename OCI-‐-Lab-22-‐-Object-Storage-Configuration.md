@@ -41,19 +41,19 @@ The following screenshots illustrate the cost differences between a 200 GB Block
 
 **Block Volume – 200 GB with Ultra High Performance**
 
-*[Insert Screenshot: Block Volume Cost Comparison]*
+<img width="1791" height="205" alt="image" src="https://github.com/user-attachments/assets/e0eb50be-9246-4a40-bb86-31485c11635e" />
 
 **Object Storage – Archive Tier (200 GB)**
 
-*[Insert Screenshot: Archive Storage Cost Comparison]*
+<img width="1786" height="247" alt="image" src="https://github.com/user-attachments/assets/5e5494fb-1458-4d60-977a-4039e68cf784" />
 
 **Object Storage – Infrequent Access Tier (200 GB)**
 
-*[Insert Screenshot: Infrequent Access Storage Cost Comparison]*
+<img width="1791" height="445" alt="image" src="https://github.com/user-attachments/assets/c03a24df-010d-45b5-976e-89ce4ec1b4c4" />
 
 **Object Storage – Standard Tier (200 GB)**
 
-*[Insert Screenshot: Standard Storage Cost Comparison]*
+<img width="1797" height="385" alt="image" src="https://github.com/user-attachments/assets/a108c241-e91c-4065-8364-892ad4804410" />
 
 ---
 
@@ -69,29 +69,29 @@ Navigate to the Buckets section using the following path:
 Navigation Menu > Storage > Object Storage & Archive Storage > Buckets
 ```
 
-*[Insert Screenshot: OCI Navigation to Object Storage Buckets]*
+<img width="1165" height="488" alt="image" src="https://github.com/user-attachments/assets/1a012d58-a978-471a-bfa6-09e3023868c0" />
 
 ### Step 2: Start Bucket Creation
 
 On the Buckets page, click **Create Bucket** to open the bucket configuration form.
 
-*[Insert Screenshot: Create Bucket Option]*
+<img width="997" height="349" alt="image" src="https://github.com/user-attachments/assets/64550fcf-0b83-4243-86e7-fd90c39ac9b9" />
 
 ### Step 3: Enter the Bucket Name
 
 On the Create Bucket page, provide the following bucket name:
 
 ```text
-sample-bucket-11
+sample-bucket
 ```
 
-*[Insert Screenshot: Entering Bucket Name]*
+<img width="897" height="175" alt="image" src="https://github.com/user-attachments/assets/c24c6c9d-36d3-4a0d-96b6-20ac708bba0e" />
 
 ### Step 4: Choose the Bucket Scope
 
 Select the required **Bucket Scope**, which determines where the bucket name must be unique.
 
-*[Insert Screenshot: Bucket Scope Selection]*
+<img width="977" height="272" alt="image" src="https://github.com/user-attachments/assets/cd09a7db-b1d1-4cca-acff-5707840c59e7" />
 
 OCI provides the following scope options:
 
@@ -105,7 +105,7 @@ OCI provides the following scope options:
 
 Choose the appropriate storage tier based on how frequently you expect to access the stored objects.
 
-*[Insert Screenshot: Default Storage Tier Selection]*
+<img width="1003" height="225" alt="image" src="https://github.com/user-attachments/assets/13ace1df-2d61-44d2-9da2-87857ec4dbc9" />
 
 The available storage tiers include:
 
@@ -118,9 +118,9 @@ When the Standard storage tier is selected, OCI provides an option to enable **A
 
 Enable this option if you want OCI to automatically move objects that are accessed less frequently from Standard storage to a lower-cost storage tier.
 
-*[Insert Screenshot: Auto-Tiering Configuration]*
+<img width="1047" height="198" alt="image" src="https://github.com/user-attachments/assets/4c6c6b5e-f360-4b22-8ec7-ef4eb1b7c0e6" />
 
-*[Insert Screenshot: Auto-Tiering Enabled]*
+<img width="1055" height="202" alt="image" src="https://github.com/user-attachments/assets/d497dea3-a6d6-4000-a6bc-10eb0e7ade66" />
 
 ### Step 7: Enable Object Versioning
 
@@ -132,13 +132,14 @@ Versioning helps preserve previous object versions when:
 - An existing object is overwritten.
 - An object is deleted.
 
-*[Insert Screenshot: Object Versioning Option]*
+<img width="906" height="108" alt="image" src="https://github.com/user-attachments/assets/b3cd8b74-196c-4c60-90f6-adb980535823" />
 
 ### Step 8: Enable Object Events
 
-Enable **Emit Object Events** if you want to use OCI Events Service to trigger automation when object-related changes occur.
+* Enable **Emit Object Events** if you want to use OCI Events Service to trigger automation when object-related changes occur.
+* As of now, we will **Disable** this option.
 
-*[Insert Screenshot: Emit Object Events Configuration]*
+<img width="632" height="97" alt="image" src="https://github.com/user-attachments/assets/9d570baf-ac74-464d-a7a5-e004f6eeaaed" />
 
 ### Step 9: Configure Uncommitted Multipart Upload Cleanup
 
@@ -146,19 +147,19 @@ Enable **Uncommitted Multipart Uploads Cleanup** to configure automatic cleanup 
 
 Multipart uploads divide large files into smaller parts during the upload process. If an upload is not completed, the cleanup configuration can remove uncommitted uploads older than seven days.
 
-*[Insert Screenshot: Uncommitted Multipart Upload Cleanup]*
+<img width="750" height="111" alt="image" src="https://github.com/user-attachments/assets/bf63e13c-2ee8-47eb-bad5-61ce8309de28" />
 
 ### Step 10: Review Encryption Settings
 
 Select the required **Encryption** configuration for the bucket.
 
-*[Insert Screenshot: Encryption Configuration]*
+<img width="1021" height="148" alt="image" src="https://github.com/user-attachments/assets/94ef6aac-ab0e-4dca-846a-3348616270e4" />
 
 ### Step 11: Create the Bucket
 
 After reviewing all the selected settings, click **Create Bucket** at the bottom of the page.
 
-*[Insert Screenshot: Final Create Bucket Button]*
+<img width="376" height="87" alt="image" src="https://github.com/user-attachments/assets/fab54335-1b56-40d1-902d-e2505bd59ed7" />
 
 ### Step 12: Verify Bucket Creation
 
@@ -167,10 +168,10 @@ Once the operation is complete, the newly created bucket should appear in the Bu
 Our bucket name is:
 
 ```text
-sample-bucket-11
+sample-bucket
 ```
 
-*[Insert Screenshot: Successfully Created Bucket]*
+<img width="1267" height="442" alt="image" src="https://github.com/user-attachments/assets/1ef11480-4d7f-492c-8b4e-f1d5eaade4e0" />
 
 ---
 
@@ -183,16 +184,16 @@ After creating the bucket, we can upload files into it.
 Open the newly created bucket and navigate to its Objects section.
 
 ```text
-Bucket Details (sample-bucket-11) > Objects
+Bucket Details (sample-bucket) > Objects
 ```
 
-*[Insert Screenshot: Bucket Details – Objects Section]*
+<img width="1267" height="557" alt="image" src="https://github.com/user-attachments/assets/6b1e0dcf-3243-4555-b449-f35b8eac699f" />
 
 ### Step 2: Start Uploading
 
 Click **Upload Objects** to open the upload window.
 
-*[Insert Screenshot: Upload Objects Button]*
+<img width="455" height="222" alt="image" src="https://github.com/user-attachments/assets/2388f9f5-bacf-4079-bc7e-7842dc09fa92" />
 
 ### Step 3: Enter an Object Name Prefix
 
@@ -200,13 +201,13 @@ On the Upload Objects page, you can provide an **Object Name Prefix**.
 
 This field is optional, but it can help organize uploaded objects by adding a common prefix to their names.
 
-*[Insert Screenshot: Object Name Prefix Field]*
+<img width="935" height="247" alt="image" src="https://github.com/user-attachments/assets/33ccfa39-c908-4ac8-96dc-9bd98985e348" />
 
 ### Step 4: Select the Storage Tier
 
 Choose the storage tier that should be used for the uploaded objects.
 
-*[Insert Screenshot: Upload Storage Tier Selection]*
+<img width="1003" height="245" alt="image" src="https://github.com/user-attachments/assets/b7981ca1-7279-4d01-8041-f6dac214dca2" />
 
 The available options are:
 
@@ -220,9 +221,7 @@ Choose the files you want to upload from your computer. You can select more than
 
 After selecting the required files, click **Next**.
 
-*[Insert Screenshot: Selecting Files for Upload]*
-
-*[Insert Screenshot: Selected Files]*
+<img width="1492" height="405" alt="image" src="https://github.com/user-attachments/assets/8bfa0fd2-5b46-443c-884a-815d939e835b" />
 
 ### Step 6: Review and Upload
 
@@ -230,13 +229,13 @@ Review the selected files and upload settings.
 
 If everything is correct, click **Upload Objects**.
 
-*[Insert Screenshot: Review Upload Details]*
+<img width="1197" height="472" alt="image" src="https://github.com/user-attachments/assets/c16bf74e-eb52-4292-806f-054c63869c03" />
 
 ### Step 7: Complete the Upload
 
 Wait until the selected files have finished uploading. Once the upload process is complete, click **Close**.
 
-*[Insert Screenshot: Upload Completed]*
+<img width="1210" height="470" alt="image" src="https://github.com/user-attachments/assets/c169495b-9586-4936-b55d-786bfad2ccb8" />
 
 ### Step 8: Verify Uploaded Objects
 
@@ -244,7 +243,7 @@ Return to the Objects section of the bucket.
 
 You should now be able to see the uploaded files in the object list. If you provided an object name prefix, you will also notice that the prefix appears before the object name.
 
-*[Insert Screenshot: Uploaded Objects Displayed in Bucket]*
+<img width="1270" height="567" alt="image" src="https://github.com/user-attachments/assets/14f0517e-b4d6-4bb6-9d12-13481af2a10f" />
 
 ---
 
@@ -281,19 +280,19 @@ A Pre-Authenticated Request allows access to an Object Storage bucket or a parti
 
 Navigate to the bucket details page and select the **Management** section.
 
-*[Insert Screenshot: Bucket Management Section]*
+<img width="1005" height="456" alt="image" src="https://github.com/user-attachments/assets/03b5bcda-a6a2-46fe-9971-126d25fd13f2" />
 
 ### Step 2: Create a Pre-Authenticated Request
 
 Locate and click **Create Pre-Authenticated Request**.
 
-*[Insert Screenshot: Create Pre-Authenticated Request Button]*
+<img width="1005" height="456" alt="image" src="https://github.com/user-attachments/assets/a6d21622-75f6-4b57-871d-9e3cb2fb7568" />
 
 ### Step 3: Enter a Request Name
 
 On the Create Pre-Authenticated Request page, provide a suitable name for the request.
 
-*[Insert Screenshot: PAR Name Configuration]*
+<img width="890" height="171" alt="image" src="https://github.com/user-attachments/assets/20b9cdbf-0fbc-46b5-b502-d65ecdf7bb23" />
 
 ### Step 4: Select the Request Target
 
@@ -301,19 +300,19 @@ Choose the **Pre-Authenticated Request Target**.
 
 If you select **Object** as the target, you will also need to specify the particular object for which access is being provided.
 
-*[Insert Screenshot: PAR Target Selection]*
+<img width="1333" height="257" alt="image" src="https://github.com/user-attachments/assets/84addf8f-be9d-42b7-a8ab-d3c63e705eb6" />
 
 ### Step 5: Configure Access Type and Expiration
 
 Select the required **Access Type** and configure the **Expiration** date and time for the request.
 
-*[Insert Screenshot: PAR Access Type and Expiration Settings]*
+<img width="888" height="235" alt="image" src="https://github.com/user-attachments/assets/430e6d0e-644b-4791-9c96-05a24e60f8e6" />
 
 ### Step 6: Create the Request
 
 After checking the selected options, click **Create Pre-Authenticated Request**.
 
-*[Insert Screenshot: Create PAR Confirmation]*
+<img width="532" height="83" alt="image" src="https://github.com/user-attachments/assets/b21ae548-28f6-4959-9775-86c99db844d5" />
 
 ### Step 7: Copy the PAR URL
 
@@ -323,7 +322,7 @@ Copy the **Pre-Authenticated Request URL** and save it somewhere secure. The URL
 
 After copying it, click **Close**.
 
-*[Insert Screenshot: Copy Pre-Authenticated Request URL]*
+<img width="974" height="481" alt="image" src="https://github.com/user-attachments/assets/4a9bcd4c-37fa-4a9d-9e1a-496adf9a316b" />
 
 ### Step 8: Test the PAR URL
 
@@ -331,7 +330,7 @@ Paste the copied URL into a web browser.
 
 If the request is valid and has the required permissions, the associated object should open in the browser.
 
-*[Insert Screenshot: Object Opened Using PAR URL]*
+<img width="1523" height="767" alt="image" src="https://github.com/user-attachments/assets/044f906a-ce6d-42ab-8f14-268acc556c07" />
 
 **Important:** A PAR URL acts as a bearer credential. Anyone who obtains the URL may be able to use the permissions it grants until it expires or is revoked. Do not share it publicly unless that is intended.
 
