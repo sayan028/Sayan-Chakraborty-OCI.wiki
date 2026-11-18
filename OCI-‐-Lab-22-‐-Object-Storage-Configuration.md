@@ -344,13 +344,13 @@ Lifecycle policies help automate the management of objects stored in a bucket. T
 
 From the bucket details page, navigate to the **Policies** section.
 
-*[Insert Screenshot: Bucket Policies Section]*
+<img width="998" height="482" alt="image" src="https://github.com/user-attachments/assets/79937f5a-2746-4db5-b924-0713c2b38384" />
 
 ### Step 2: Start Creating a Lifecycle Rule
 
 Scroll to the **Lifecycle Policy Rules** area and click **Create Rule**.
 
-*[Insert Screenshot: Create Lifecycle Rule Button]*
+<img width="998" height="482" alt="image" src="https://github.com/user-attachments/assets/3b4162bc-c66c-4e06-a4cd-e1dcc45e3281" />
 
 ### Step 3: Check IAM Policy Permissions
 
@@ -363,17 +363,8 @@ If this message appears, you may see options such as:
 
 If the automatic option does not work, the required policy can be added manually by an administrator with the appropriate permissions.
 
-In the reference lab, the following policy statement was used:
-
-```text
-Allow service objectstorage-us-ashburn-1 to manage object-family in tenancy
-```
-
-The policy was added at the root compartment level.
-
-*[Insert Screenshot: IAM Policy Permission Warning]*
-
-*[Insert Screenshot: Adding the IAM Policy Statement]*
+<img width="1012" height="416" alt="image" src="https://github.com/user-attachments/assets/fd5a5280-f8ab-4515-a9bf-5f32408fe3ed" />
+<img width="1512" height="611" alt="image" src="https://github.com/user-attachments/assets/2357a815-a82f-4db2-bd23-27e837ee2c1e" />
 
 **Note:** The service principal shown above is specific to the reference environment. Check the correct Object Storage service principal and required permissions for your own tenancy and region before using a policy statement.
 
@@ -383,31 +374,31 @@ After adding the required IAM policy, return to the bucket's Lifecycle Policy Ru
 
 The missing-policy notification should no longer appear if the required permissions have been configured correctly.
 
-*[Insert Screenshot: Lifecycle Rule Page After Policy Configuration]*
+<img width="1497" height="590" alt="image" src="https://github.com/user-attachments/assets/5016fb14-ecfd-45fb-8104-86041c7f803b" />
 
 ### Step 5: Enter the Rule Name
 
 Provide a suitable name for the lifecycle rule.
 
-*[Insert Screenshot: Lifecycle Rule Name]*
+<img width="890" height="143" alt="image" src="https://github.com/user-attachments/assets/336166fa-8784-4e89-a5b8-180f5ec17031" />
 
 ### Step 6: Select the Target
 
 Choose the target to which the lifecycle rule should apply.
 
-*[Insert Screenshot: Lifecycle Rule Target Selection]*
+<img width="1612" height="303" alt="image" src="https://github.com/user-attachments/assets/2314d4e7-4e5e-4a3a-8101-be0be3e7ecdf" />
 
 ### Step 7: Choose the Lifecycle Action
 
 Select the required **Lifecycle Action** from the available options.
 
-*[Insert Screenshot: Lifecycle Action Selection]*
+<img width="1011" height="198" alt="image" src="https://github.com/user-attachments/assets/b2ee4bb0-f6e7-4797-a75e-c6338f75f8dd" />
 
 ### Step 8: Configure the Number of Days
 
 Enter the required number of days for the selected lifecycle action and click **Create Rule**.
 
-*[Insert Screenshot: Number of Days and Create Rule]*
+<img width="1206" height="144" alt="image" src="https://github.com/user-attachments/assets/fbbf36da-e7ba-47c4-867b-e83132902723" />
 
 ### Step 9: Manage an Existing Lifecycle Rule
 
@@ -415,7 +406,7 @@ If you need to modify or manage a lifecycle rule later, open its **Actions** men
 
 From there, select the relevant management option, such as **Edit Rule**, or use the available options to disable or delete the rule.
 
-*[Insert Screenshot: Lifecycle Rule Actions Menu]*
+<img width="990" height="457" alt="image" src="https://github.com/user-attachments/assets/6121b615-3bcb-49a9-bc73-7ce493b64776" />
 
 ---
 
@@ -431,33 +422,33 @@ If Object Versioning is enabled on the bucket (`BucketVersioningEnabled`), the r
 
 To proceed, open the bucket details page and use the **Suspend** option for Object Versioning. If required, versioning can be enabled again from the same section.
 
-*[Insert Screenshot: Suspending Object Versioning]*
+<img width="1052" height="486" alt="image" src="https://github.com/user-attachments/assets/3698a813-4320-4d5a-bfe7-7fac7a61a78e" />
 
-*[Insert Screenshot: Object Versioning Status]*
+<img width="1045" height="514" alt="image" src="https://github.com/user-attachments/assets/e398dcf6-8e7d-4e85-8561-b5ef5a6a5165" />
 
 ### Step 1: Open the Policies Section
 
 Go to the bucket details page and select **Policies**.
 
-*[Insert Screenshot: Bucket Policies Section]*
+<img width="1005" height="502" alt="image" src="https://github.com/user-attachments/assets/06a12c0f-6c42-4865-aeda-cd92fd1e87c2" />
 
 ### Step 2: Locate Retention Rules
 
 Scroll down to the **Retention Rules** section and click **Create Rule**.
 
-*[Insert Screenshot: Create Retention Rule Option]*
+<img width="1005" height="502" alt="image" src="https://github.com/user-attachments/assets/27e2d21c-dfc0-41a1-a773-4c410acc5aa0" />
 
 ### Step 3: Enter the Retention Rule Name
 
 On the Create Retention Rule page, enter a suitable name for the rule.
 
-*[Insert Screenshot: Retention Rule Name]*
+<img width="896" height="175" alt="image" src="https://github.com/user-attachments/assets/b9e55b31-c68d-4eff-ae80-fed5b8d74c85" />
 
 ### Step 4: Select the Retention Rule Type
 
 Choose the required **Retention Rule Type**.
 
-*[Insert Screenshot: Retention Rule Type Selection]*
+<img width="1588" height="190" alt="image" src="https://github.com/user-attachments/assets/b62ea3a0-b02f-4ca0-b0a2-2554a57873c3" />
 
 OCI provides the following types:
 
@@ -468,7 +459,7 @@ OCI provides the following types:
 
 If you select **Time-bound**, specify the required retention duration using the available Days or Years option.
 
-*[Insert Screenshot: Retention Duration Configuration]*
+<img width="1035" height="311" alt="image" src="https://github.com/user-attachments/assets/29f179f2-925c-4789-9171-74feee962c0a" />
 
 ### Step 6: Understand Retention Rule Lock
 
@@ -480,13 +471,14 @@ The reference lab highlights that removing a locked rule may require deleting th
 
 Therefore, carefully review the retention settings before locking a rule.
 
-*[Insert Screenshot: Retention Rule Lock Configuration]*
+<img width="1017" height="128" alt="image" src="https://github.com/user-attachments/assets/8472e17e-e8f7-4a4c-b6f4-b7a9644eaf7c" />
 
 ### Step 7: Create the Retention Rule
 
 After reviewing the rule type, duration, and lock settings, click **Create Rule**.
 
-*[Insert Screenshot: Create Retention Rule Button]*
+<img width="1210" height="490" alt="image" src="https://github.com/user-attachments/assets/b2642764-34eb-41c4-9b0e-6b2c154e32b7" />
+<img width="1277" height="377" alt="image" src="https://github.com/user-attachments/assets/70e94d18-47f5-4313-9428-cc65de281ccd" />
 
 ---
 
