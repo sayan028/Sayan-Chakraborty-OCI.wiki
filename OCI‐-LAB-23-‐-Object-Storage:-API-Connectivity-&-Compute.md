@@ -498,27 +498,14 @@ Once the files are prepared, we can upload them to our Object Storage bucket usi
 The general command syntax is:
 
 ```bash
-oci os object put -bn <bucket-name> --file <file-path> --name <object-name>
+oci os object put -bn <bucket-name> --file <object-name>
 ```
+<img width="1158" height="267" alt="image" src="https://github.com/user-attachments/assets/5b071b72-2ba6-4ece-9bd7-1cefdf7d5371" />
 
 Where:
 
 - `-bn` specifies the bucket name.
-- `--file` specifies the local file path.
 - `--name` specifies the object name to be created inside the bucket.
-
-### Example
-
-Suppose our bucket name is `Test-bucket` and the file we want to upload is `object-storage-backup.tar.gz`.
-
-Execute:
-
-```bash
-oci os object put \
--bn Test-bucket \
---file object-storage-backup.tar.gz \
---name object-storage-backup.tar.gz
-```
 
 The OCI CLI will initiate the upload process and transfer the file from the Linux Compute Instance to the specified Object Storage bucket.
 
@@ -534,11 +521,14 @@ Open the Objects section.
 
 You should now see the uploaded object listed inside the bucket.
 
+<img width="1277" height="380" alt="image" src="https://github.com/user-attachments/assets/23482125-9e92-448f-a05f-71eb241e3973" />
+
 We can also verify the object through the CLI:
 
 ```bash
-oci os object list -bn Test-bucket
+oci os object list -bn sample-bucket
 ```
+<img width="917" height="583" alt="image" src="https://github.com/user-attachments/assets/f8d54e22-a2ee-4715-9332-9c02b6d67047" />
 
 If the object appears in the output, the upload has been completed successfully.
 
