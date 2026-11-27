@@ -1,6 +1,3 @@
-
-# LAB 18 – OCI Object Storage: API Connectivity with Compute Instance
-
 ## 1. Introduction
 
 Oracle Cloud Infrastructure (OCI) provides Object Storage to store and manage different types of data, such as documents, images, backup files, scripts, and application data.
