@@ -202,5 +202,3 @@ The practical activities included:
 6. Creating a subscription and selecting its protocol.
 7. Confirming an email subscription.
 8. Verifying the subscription status after activation.
-
-**End of LAB 14 – OCI Topics & Notifications**
