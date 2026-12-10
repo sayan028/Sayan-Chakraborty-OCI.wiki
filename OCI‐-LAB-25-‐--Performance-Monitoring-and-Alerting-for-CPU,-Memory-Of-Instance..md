@@ -8,8 +8,8 @@ This helps administrators identify resource-related issues and take necessary ac
 
 In this lab, we will configure two alarms:
 
-- **CPU Utilization Alarm:** A typical threshold is 90%.
-- **Memory Utilization Alarm:** A typical threshold is 85%.
+- **CPU Utilization Alarm:** A typical threshold is 75%.
+- **Memory Utilization Alarm:** A typical threshold is 75%.
 
 We will also learn how to increase the Compute Instance configuration by adjusting the number of OCPUs or the amount of memory when high utilization continues.
 
