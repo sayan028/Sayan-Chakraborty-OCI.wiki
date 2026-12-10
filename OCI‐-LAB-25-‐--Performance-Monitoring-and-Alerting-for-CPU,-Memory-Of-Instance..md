@@ -185,24 +185,27 @@ If everything is correct, click **Create**.
 
 The CPU utilization alarm is now configured.
 
+<img width="1607" height="762" alt="image" src="https://github.com/user-attachments/assets/18a915c4-e676-45b3-90b1-a97d6a012c1f" />
+<img width="1612" height="523" alt="image" src="https://github.com/user-attachments/assets/d3955fba-5420-4990-9c8c-68334a280411" />
+
 ---
 
 ## 4. Creating an Alarm for Memory Utilization
 
 Similar to CPU monitoring, we can configure an alarm to track memory usage on a Compute Instance.
 
-For this lab, we will use a typical memory utilization threshold of **85%**.
+For this lab, we will use a typical memory utilization threshold of **75%**.
+<img width="1897" height="772" alt="image" src="https://github.com/user-attachments/assets/c2313292-5365-4c36-9ee9-53f13aa903a5" />
 
 ### Step 1: Enter Alarm Information
 
 Provide the alarm details:
 
 ```text
-Alarm Name: High-Memory-Utilization
+Alarm Name: High-Memory-Utilization-alert
 Alarm Summary: Monitors memory usage of the Compute Instance.
 ```
-
-![Enter memory alarm details](ADD-YOUR-SCREENSHOT-HERE)
+<img width="1070" height="285" alt="image" src="https://github.com/user-attachments/assets/ce0c2cf6-910d-4929-ac12-5960602b450f" />
 
 ### Step 2: Select Creation Mode
 
@@ -212,7 +215,7 @@ Choose:
 Basic Mode
 ```
 
-![Select Basic Mode for memory alarm](ADD-YOUR-SCREENSHOT-HERE)
+<img width="1632" height="193" alt="image" src="https://github.com/user-attachments/assets/fc40f7c6-148d-4046-b2e1-3fc6da23f559" />
 
 ### Step 3: Configure Metric Description
 
@@ -221,7 +224,7 @@ Under Metric Description, select:
 - **Compartment:** Choose the compartment containing the Compute Instance.
 - **Interval:** Select the required metric evaluation interval.
 
-![Configure memory metric description](ADD-YOUR-SCREENSHOT-HERE)
+<img width="871" height="556" alt="image" src="https://github.com/user-attachments/assets/3d2cf5f9-1077-4dc2-b443-0a8b651797ee" />
 
 ### Step 4: Set the Memory Trigger Rule
 
@@ -236,12 +239,12 @@ Configure the trigger rule using the available options:
 For this lab, enter the threshold value:
 
 ```text
-85
+75
 ```
 
 Choose the appropriate operator and configure the remaining fields.
 
-![Configure memory trigger rule](ADD-YOUR-SCREENSHOT-HERE)
+<img width="1132" height="527" alt="image" src="https://github.com/user-attachments/assets/cba07556-7a74-4393-9b12-a41f264c9089" />
 
 ### Step 5: Add Additional Trigger Rules (Optional)
 
@@ -249,7 +252,8 @@ If required, use **Add Additional Trigger Rule** to include further conditions.
 
 Once the configuration is complete, click **Next**.
 
-![Add memory trigger rules](ADD-YOUR-SCREENSHOT-HERE)
+<img width="383" height="120" alt="image" src="https://github.com/user-attachments/assets/adc97ca0-bd2e-4897-8bed-047e462b4383" />
+<img width="1890" height="90" alt="image" src="https://github.com/user-attachments/assets/ff6045fc-69e3-4062-a36b-8e50208df5a0" />
 
 ### Step 6: Define Alarm Notifications
 
@@ -261,7 +265,7 @@ Under the Destination section, select:
 
 This allows the alarm to send notifications through the selected notification destination.
 
-![Configure memory alarm notification](ADD-YOUR-SCREENSHOT-HERE)
+<img width="1042" height="582" alt="image" src="https://github.com/user-attachments/assets/c89d98a0-7b36-446e-beac-f2c35c013e08" />
 
 ### Step 7: Configure Message Grouping
 
@@ -273,13 +277,14 @@ Group notifications across metric streams
 
 This groups multiple metric-stream notifications into one alarm-level notification when the relevant conditions occur together.
 
-![Configure memory message grouping](ADD-YOUR-SCREENSHOT-HERE)
+<img width="551" height="266" alt="image" src="https://github.com/user-attachments/assets/e4fcc8c8-02a0-4b8f-9d61-2b682aa1596d" />
 
 ### Step 8: Enable the Alarm
 
 Enable the alarm and click **Next**.
 
-![Enable memory alarm](ADD-YOUR-SCREENSHOT-HERE)
+<img width="668" height="130" alt="image" src="https://github.com/user-attachments/assets/a71bca41-2603-4afa-bb44-9f883c38a61b" />
+<img width="1883" height="82" alt="image" src="https://github.com/user-attachments/assets/fbda1fc5-36c3-4147-8fce-492c46942ac1" />
 
 ### Step 9: Review and Create
 
@@ -287,9 +292,12 @@ Check the configuration and confirm that the memory threshold and notification s
 
 Click **Create** to finish the process.
 
-![Review and create memory alarm](ADD-YOUR-SCREENSHOT-HERE)
+<img width="1890" height="66" alt="image" src="https://github.com/user-attachments/assets/ef7a04f7-7650-4671-bf7e-b60208d0b403" />
 
 The memory utilization alarm has now been configured.
+
+<img width="1616" height="767" alt="image" src="https://github.com/user-attachments/assets/236bb2b3-3231-4c99-bd53-415fa7d98583" />
+<img width="1597" height="566" alt="image" src="https://github.com/user-attachments/assets/d4d538c5-80c0-455c-beca-5bd4c817add7" />
 
 ---
 
@@ -331,7 +339,7 @@ OCI Console
    → Navigation Menu
    → Compute
    → Instances
-   → Select Instance (Example: bastion-server1)
+   → Select Instance (Example: bastion-server)
    → Actions
    → More Actions
    → Edit
@@ -345,7 +353,7 @@ Scroll down the Edit Instance page until you reach the **Shape Name** section.
 
 Click the **Expand** button to view the available shape configuration options.
 
-![Expand Shape Name configuration](ADD-YOUR-SCREENSHOT-HERE)
+<img width="1470" height="292" alt="image" src="https://github.com/user-attachments/assets/578e6f1d-93d5-497f-b04e-93cbf0cefda1" />
 
 ### Step 3: Increase CPU or Memory
 
@@ -358,7 +366,8 @@ You can adjust:
 
 Choose values based on the application's requirements and the supported limits of the selected Compute shape.
 
-![Modify OCPU and memory configuration](ADD-YOUR-SCREENSHOT-HERE)
+<img width="1425" height="582" alt="image" src="https://github.com/user-attachments/assets/b9f22055-df66-41d0-89d8-256bbdee8bae" />
+<img width="1045" height="196" alt="image" src="https://github.com/user-attachments/assets/db3add5b-84f0-4364-ad5b-bf3d0d0eb857" />
 
 ### Step 4: Save the Changes
 
@@ -367,6 +376,7 @@ After updating the required configuration, click:
 ```text
 Save Changes
 ```
+<img width="402" height="83" alt="image" src="https://github.com/user-attachments/assets/75cfd741-80f4-4a21-989b-d25cc442cf3d" />
 
 OCI may prompt you to reboot the instance to apply the updated configuration.
 
@@ -376,7 +386,7 @@ If the reboot confirmation appears, review the prompt and select:
 Reboot Instance
 ```
 
-![Confirm instance reboot](ADD-YOUR-SCREENSHOT-HERE)
+<img width="1477" height="898" alt="image" src="https://github.com/user-attachments/assets/8e3ffce7-033c-40e4-8926-76b3f5609fc5" />
 
 **Important:** Rebooting an instance can temporarily interrupt running applications and services. Plan the change accordingly and ensure that important workloads are protected before proceeding.
 
@@ -388,12 +398,12 @@ Reboot Instance
 |---|---|---|
 | Alarm Name | High-CPU-Utilization | High-Memory-Utilization |
 | Metric | CPU Utilization | Memory Utilization |
-| Typical Threshold | 90% | 85% |
+| Typical Threshold | 75% | 75% |
 | Creation Mode | Basic Mode | Basic Mode |
 | Notification Destination | OCI Notifications Topic | OCI Notifications Topic |
 | Message Grouping | Group across metric streams | Group across metric streams |
 
-**Note:** The 90% CPU and 85% memory values are example thresholds used in this lab. Actual thresholds should be selected according to workload requirements. Memory metrics also depend on the availability and configuration of the required monitoring metric source.
+**Note:** The 75% CPU and 75% memory values are example thresholds used in this lab. Actual thresholds should be selected according to workload requirements. Memory metrics also depend on the availability and configuration of the required monitoring metric source.
 
 ---
 
@@ -405,8 +415,8 @@ The activities covered include:
 
 1. Opening the OCI Monitoring Alarm Definitions page.
 2. Creating alarms through Compute Instance Monitoring.
-3. Configuring a CPU utilization alarm with a 90% threshold.
-4. Creating a memory utilization alarm with an 85% threshold.
+3. Configuring a CPU utilization alarm with a 75% threshold.
+4. Creating a memory utilization alarm with an 75% threshold.
 5. Setting alarm trigger conditions and severity.
 6. Connecting alarms to OCI Notifications topics.
 7. Configuring message grouping.
@@ -427,5 +437,3 @@ After completing this lab, you should be able to:
 - Modify Compute Instance resources by increasing OCPUs or memory.
 
 ---
-
-**End of Lab – Performance Monitoring of Compute Instances and CPU & Memory Alerts**
