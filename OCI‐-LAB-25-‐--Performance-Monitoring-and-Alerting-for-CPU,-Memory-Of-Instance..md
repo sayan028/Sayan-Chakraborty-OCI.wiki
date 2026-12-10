@@ -424,16 +424,4 @@ The activities covered include:
 9. Investigating high CPU and memory utilization.
 10. Increasing OCPUs or memory when additional resources are required.
 
-## 9. Learning Outcomes
-
-After completing this lab, you should be able to:
-
-- Monitor CPU and memory utilization of OCI Compute Instances.
-- Understand the purpose of OCI Monitoring Alarms.
-- Configure alarm thresholds and trigger rules.
-- Connect Monitoring Alarms with OCI Notifications.
-- Understand alarm-level message grouping.
-- Identify instances experiencing sustained high resource utilization.
-- Modify Compute Instance resources by increasing OCPUs or memory.
-
 ---
