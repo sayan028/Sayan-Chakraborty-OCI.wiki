@@ -124,7 +124,7 @@ A low-cost storage option designed for data that is accessed infrequently but ne
 
 A platform for developing, training, and managing machine learning models. It can be used to work with different types of datasets, including unstructured data.
 
-## 4. Difference Between Structured Data and Unstructured Data
+## Difference Between Structured Data and Unstructured Data
 
 | Basis | Structured Data | Unstructured Data |
 |---|---|---|
@@ -137,7 +137,7 @@ A platform for developing, training, and managing machine learning models. It ca
 | Examples | Employee records, bank details, and sales records. | Images, videos, audio, and PDF documents. |
 | OCI Services | Autonomous Database, Base Database Service, MySQL HeatWave. | Object Storage, File Storage, Archive Storage. |
 
-## 5. Real-Life Example
+## Real-Life Example
 
 Consider an organisation that maintains employee information.
 
@@ -159,7 +159,7 @@ This information can be stored in a relational database because it follows a pre
 
 These files can be stored in OCI Object Storage because they do not follow a fixed row-and-column format.
 
-## 6. How OCI Handles Both Types of Data
+## How OCI Handles Both Types of Data
 
 An organisation can use multiple OCI services together to manage its data.
 
@@ -171,7 +171,7 @@ For example:
 4. Older files that are rarely accessed can be moved to OCI Archive Storage.
 5. Data Science services can be used to process and analyse suitable datasets.
 
-## 7. Summary
+## Summary
 
 - **Structured Data:** Information organised in a predefined format, generally using rows and columns. Example: Employee records and bank transactions.
 - **Unstructured Data:** Information that does not follow a fixed tabular format. Example: Images, videos, audio files, and PDF documents.
