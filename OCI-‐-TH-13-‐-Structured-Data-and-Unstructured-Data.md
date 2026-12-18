@@ -3,7 +3,7 @@
 
 ---
 
-## 1. Introduction
+## Introduction
 
 Data is an important part of every organisation. It is generated in different formats and is stored, processed, and managed using various technologies.
 
@@ -14,7 +14,7 @@ Based on how information is organised, data can mainly be classified into two ca
 
 Oracle Cloud Infrastructure (OCI) provides different cloud services to store, manage, process, and analyse both types of data.
 
-## 2. Structured Data
+## 1. Structured Data
 
 **Structured data** refers to information that is organised in a predefined format, usually arranged in rows and columns. It follows a fixed structure or schema, which makes it easier to store, search, retrieve, and analyse.
 
@@ -67,7 +67,7 @@ A managed MySQL database service that supports transactional and analytical work
 
 A managed database service designed for applications that require flexible data models, including key-value and document-based data.
 
-## 3. Unstructured Data
+## 2. Unstructured Data
 
 **Unstructured data** refers to information that does not follow a fixed tabular format or predefined relational database structure. It may contain different types of content, making it more difficult to organise and analyse using traditional relational database methods.
 
